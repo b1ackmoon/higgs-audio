@@ -1,0 +1,712 @@
+{
+  "data": [
+    {
+      "id": "nezha_001",
+      "text": " 清晨的薄雾渐渐散去，露出了远方连绵的山脉。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_001.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_002",
+      "text": " 地球的自转轴与其公转轨道平面存在一个二十三度的倾角。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_002.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_003",
+      "text": " 人工智能的发展速度，真的超乎了所有人的想象吗？",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_003.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_004",
+      "text": " 博物馆里陈列着青铜器、陶瓷、书画等多种珍贵文物。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_004.wav",
+      "duration": 3.19,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_005",
+      "text": " 暴风雨过后，一道绚丽的彩虹横跨在湛蓝的天空。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_005.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_006",
+      "text": " 城市规划者需要综合处理交通、住房和环境之间的复杂关系。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_006.wav",
+      "duration": 3.46,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_007",
+      "text": " 光在真空中的传播速度是宇宙中最快的速度。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_007.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_008",
+      "text": " 传统的纸质书籍，依然拥有其独特的魅力和阅读体验。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_008.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_009",
+      "text": " 请问，下一班开往市中心的地铁还有几分钟到站？",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_009.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_010",
+      "text": "这幅油画的色彩运用真是大胆而富有表现力啊！",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_010.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_011",
+      "text": "宇宙诞生于一百三十八亿年前的一次大爆炸。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_011.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_012",
+      "text": "细胞是构成生命体的最基本结构和功能单位。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_012.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_013",
+      "text": "历史记录不仅仅是事实的堆砌，更是对过去的诠释。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_013.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_014",
+      "text": "柔软的绒毛在柔和的日光下，闪烁着温暖的光泽。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_014.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_015",
+      "text": "为什么有些鸟类每年都需要进行长途的季节性迁徙？",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_015.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_016",
+      "text": "经济全球化促进了各国之间的贸易往来与文化交流。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_016.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_017",
+      "text": "那个复杂的算法难题，最终被一位年轻的程序员解决了。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_017.wav",
+      "duration": 3.13,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_018",
+      "text": "竹林深处，一座古老的寺庙静静地矗立在山坡上。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_018.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_019",
+      "text": "抽象的哲学思辨，有助于我们更深刻地理解世界。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_019.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_020",
+      "text": "他的普通话非常标准，字正腔圆，听起来很舒服。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_020.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_021",
+      "text": "许多深海生物都进化出了适应高压和黑暗环境的奇特能力。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_021.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_022",
+      "text": "这首交响乐的旋律时而激昂，时而婉转，充满了戏剧性。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_022.wav",
+      "duration": 3.19,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_023",
+      "text": "确认一下，会议的起始时间是明天上午九点整，对吗？",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_023.wav",
+      "duration": 3.24,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_024",
+      "text": "中国的书法艺术，讲究笔墨、结构、神韵的和谐统一。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_024.wav",
+      "duration": 3.24,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_025",
+      "text": "烹饪不仅是一门技术，更是一种创造和分享的艺术。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_025.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_026",
+      "text": "基因编辑技术的发展，引发了广泛的伦理和社会讨论。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_026.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_027",
+      "text": "黄昏时分，夕阳的余晖将整片云霞染成了橘红色。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_027.wav",
+      "duration": 3.19,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_028",
+      "text": "广场中央的喷泉，随着音乐的节奏变换着不同的水柱形态。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_028.wav",
+      "duration": 3.24,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_029",
+      "text": "一个优秀的用户界面，应该兼具美观性、易用性和响应速度。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_029.wav",
+      "duration": 3.71,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_030",
+      "text": "这座城市的建筑风格融合了古典与现代的多种元素。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_030.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_031",
+      "text": "潮汐现象主要是由月球和太阳的引力共同作用引起的。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_031.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_032",
+      "text": "坚持长期锻炼，对改善心血管健康非常有益。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_032.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_033",
+      "text": "这本侦探小说的情节设计环环相扣，结局出人意料。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_033.wav",
+      "duration": 3.28,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_034",
+      "text": "数据库的查询优化，是提升系统性能的关键环节之一。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_034.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_035",
+      "text": "蝴蝶翅膀上那精巧的图案，简直是大自然的杰作！",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_035.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_036",
+      "text": "茶的种类繁多，例如绿茶、红茶、乌龙茶以及普洱茶。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_036.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_037",
+      "text": "古代丝绸之路是连接东西方文明的重要商业和文化桥梁。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_037.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_038",
+      "text": "我们必须采取有效措施，以应对日益严峻的气候变化挑战。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_038.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_039",
+      "text": "这台新型望远镜能够观测到数百亿光年外的遥远星系。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_039.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_040",
+      "text": "学习一门新的编程语言，需要耐心和大量的实践。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_040.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_041",
+      "text": "请沿着这条走廊走到尽头，然后向右转就是出口。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_041.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_042",
+      "text": "冰川融化导致海平面上升，威胁着全球的沿海城市。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_042.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_043",
+      "text": "股票市场的波动受到宏观经济、政策和市场情绪的共同影响。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_043.wav",
+      "duration": 3.35,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_044",
+      "text": "这部纪录片真实地展现了野生动物在自然环境中的生存状态。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_044.wav",
+      "duration": 3.28,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_045",
+      "text": "荷叶上的水珠晶莹剔透，仿佛一颗颗美丽的珍珠。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_045.wav",
+      "duration": 3.51,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_046",
+      "text": "虚拟现实技术为游戏、教育和远程协作开辟了新的可能性。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_046.wav",
+      "duration": 3.33,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_047",
+      "text": "为了保护个人隐私，我们需要增强网络安全意识。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_047.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_048",
+      "text": "这道菜肴尝起来酸甜可口，味道层次非常丰富。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_048.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_049",
+      "text": "心理学研究表明，积极的心态有助于减轻压力和焦虑。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_049.wav",
+      "duration": 3.13,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_050",
+      "text": "他演讲的逻辑清晰，论据充分，具有很强的说服力。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_050.wav",
+      "duration": 3.22,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_051",
+      "text": "那个国家的官方语言是什么？我想提前学习一些日常用语。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_051.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_052",
+      "text": "量子计算的原理与传统计算机有着根本性的区别。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_052.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_053",
+      "text": "森林生态系统在调节气候、净化空气方面扮演着重要角色。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_053.wav",
+      "duration": 3.29,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_054",
+      "text": "这件衣服的材质非常舒适，透气性和吸湿性都很好。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_054.wav",
+      "duration": 3.4,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_055",
+      "text": "导航系统提示，前方路段拥堵，请选择备用路线。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_055.wav",
+      "duration": 3.1,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_056",
+      "text": "莎士比亚的戏剧作品，至今仍在世界各地的舞台上不断上演。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_056.wav",
+      "duration": 3.42,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_057",
+      "text": "摄影师抓拍到了雄鹰从悬崖上俯冲而下的精彩瞬间。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_057.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_058",
+      "text": "质能方程揭示了质量和能量之间深刻而简洁的关系。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_058.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_059",
+      "text": "团队合作的关键在于明确分工、有效沟通和相互信任。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_059.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_060",
+      "text": "这座悬索桥的设计巧妙地结合了力学原理与结构美学。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_060.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_061",
+      "text": "穿过这片茂密的丛林，就能看到隐藏在山谷中的瀑布。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_061.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_062",
+      "text": "不同的文化背景，塑造了人们多样的价值观和行为方式。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_062.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_063",
+      "text": "这款手机的最新操作系统，增加了很多实用且有趣的新功能。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_063.wav",
+      "duration": 3.19,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_064",
+      "text": "教育的真正目的，是教会人们如何思考，而不仅仅是记忆知识。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_064.wav",
+      "duration": 4.03,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_065",
+      "text": "琥珀中完整地保存着数千万年前的昆虫，真是不可思议！",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_065.wav",
+      "duration": 3.76,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_066",
+      "text": "在做出重要决策之前，务必全面评估其潜在的风险和收益。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_066.wav",
+      "duration": 3.37,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_067",
+      "text": "这款香水的后调是雪松和麝香，闻起来温暖而沉静。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_067.wav",
+      "duration": 3.49,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_068",
+      "text": "微生物在食品发酵、工业生产和环境保护中都有广泛应用。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_068.wav",
+      "duration": 3.6,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_069",
+      "text": "您预订的航班由于天气原因，预计将延迟起飞。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_069.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_070",
+      "text": "高效的时间管理者，总是能分清任务的优先级和紧急度。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_070.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_071",
+      "text": "远处的地平线上，一轮皎洁的明月正缓缓升起。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_071.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_072",
+      "text": "机器学习模型需要通过大量的标注数据进行训练和优化。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_072.wav",
+      "duration": 3.24,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_073",
+      "text": "长江是中国最长的河流，也是中华文明的摇篮之一。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_073.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_074",
+      "text": "他那种锲而不舍、追求卓越的精神，值得我们所有人学习。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_074.wav",
+      "duration": 3.46,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_075",
+      "text": "简洁的设计往往能带来更直观、更舒适的用户体验。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_075.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_076",
+      "text": "火山喷发是地球内部能量释放的一种壮观而危险的形式。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_076.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_077",
+      "text": "参加马拉松比赛，不仅是体力的挑战，更是意志力的考验。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_077.wav",
+      "duration": 3.28,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_078",
+      "text": "能否帮我查一下，这附近有没有评价比较好的餐厅？",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_078.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_079",
+      "text": "所谓创造力，就是将看似不相关的想法以新颖的方式连接起来。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_079.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_080",
+      "text": "瓷器的发明，是中国对世界文明做出的重要贡献。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_080.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_081",
+      "text": "这个项目的最终截止日期是本周五下午五点。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_081.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_082",
+      "text": "蜜蜂通过跳“八字舞”来告诉同伴食物源的方向和距离。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_082.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_083",
+      "text": "建筑师的设计草图，详细描绘了建筑的每一个结构细节。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_083.wav",
+      "duration": 3.19,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_084",
+      "text": "保持好奇心和求知欲，是终身学习的重要驱动力。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_084.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_085",
+      "text": "这部电影的视觉特效制作精良，场景宏大，令人震撼。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_085.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_086",
+      "text": "沙漠中的骆驼，凭借其独特的生理结构，能够长途跋涉。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_086.wav",
+      "duration": 3.42,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_087",
+      "text": "您好，欢迎致电客户服务中心，请问有什么可以帮您？",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_087.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_088",
+      "text": "一个好的科学假说，必须是可证伪并且能够被重复检验的。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_088.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_089",
+      "text": "园丁正在修剪花圃里的灌木，使其呈现出优美的造型。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_089.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_090",
+      "text": "这件艺术品引发了关于传统与创新关系的深刻思考。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_090.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_091",
+      "text": "概率论是研究随机现象统计规律性的数学分支。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_091.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_092",
+      "text": "瀑布的轰鸣声在山谷间回荡，水汽弥漫在空气中。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_092.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_093",
+      "text": "为什么我们在仰望星空时，会感到自身的渺小与敬畏？",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_093.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_094",
+      "text": "制定一份详尽的旅行计划，能让旅途变得更加顺利和愉快。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_094.wav",
+      "duration": 3.62,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_095",
+      "text": "这台服务器的中央处理器，拥有极其强大的并行计算能力。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_095.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_096",
+      "text": "民族音乐以其独特的旋律和乐器，展现了丰富的文化多样性。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_096.wav",
+      "duration": 3.47,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_097",
+      "text": "自由市场经济的核心，是由供求关系来决定价格和产量。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_097.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_098",
+      "text": "阳光透过树叶的缝隙，在林间投下斑驳的光影。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_098.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_099",
+      "text": "这个软件的新版本修复了若干已知的安全漏洞。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_099.wav",
+      "duration": 2.32,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_100",
+      "text": "探索未知的勇气，是推动人类社会不断向前发展的根本力量。",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha/nezha_100.wav",
+      "duration": 3.6,
+      "speaker": "nezha"
+    }
+  ],
+  "total_count": 100,
+  "completed_count": 100,
+  "speaker_info": {
+    "name": "nezha",
+    "model": "minmax-mock_clone_nezha_0213_20"
+  },
+  "created_at": "2025-08-04T17:58:38.053296",
+  "audio_dir": "/root/autodl-tmp/data/audio/nezha"
+}
