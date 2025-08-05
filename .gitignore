@@ -10,6 +10,7 @@ cache_*
 mlruns/
 local_download_dir/
 audioverse/data
+logs/
 # the folder pattern is sft_{year}.
 sft_20*
 data/
