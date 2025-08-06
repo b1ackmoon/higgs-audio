@@ -1,0 +1,39 @@
+{
+  "global_step": 0,
+  "current_epoch": 0,
+  "best_val_loss": Infinity,
+  "config": {
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.1,
+    "target_modules": [
+      "q_proj",
+      "v_proj",
+      "k_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "learning_rate": 0.0001,
+    "num_epochs": 1,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "warmup_steps": 100,
+    "max_grad_norm": 1.0,
+    "base_model_path": "/root/autodl-tmp/Pretrained_Models/bosonai/higgs-audio-v2-generation-3B-base",
+    "audio_tokenizer_path": "/root/autodl-tmp/Pretrained_Models/bosonai/higgs-audio-v2-tokenizer",
+    "output_dir": "/root/higgs-audio/pvc_checkpoints",
+    "final_model_dir": "/root/higgs-audio/pvc_output",
+    "dataset_path": "/root/higgs-audio/dataset.json",
+    "validation_split": 0.1,
+    "device": "cuda",
+    "mixed_precision": true,
+    "use_gradient_checkpointing": true,
+    "logging_steps": 10,
+    "save_steps": 100,
+    "eval_steps": 50,
+    "max_audio_length": 1024,
+    "audio_sample_rate": 24000
+  }
+}

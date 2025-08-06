@@ -337,7 +337,7 @@ def merge_input_ids_with_audio_features(
             & (seq_indices <= audio_features_token_ends.unsqueeze(1))
         )
         batch_indices = audio_in_batch_id[batch_indices]
-        final_embedding[batch_indices, col_indices] = audio_in_embed
+        final_embedding[batch_indices, col_indices] = audio_in_embed.to(final_embedding.dtype)
         final_input_ids[batch_indices, col_indices] = audio_in_token_idx
         if not skip_labels:
             final_labels[batch_indices, col_indices] = ignore_index
@@ -358,7 +358,7 @@ def merge_input_ids_with_audio_features(
             & (seq_indices <= audio_features_token_ends.unsqueeze(1))
         )
         batch_indices = audio_in_batch_id[batch_indices]
-        final_embedding[batch_indices, col_indices] = masked_audio_in_features
+        final_embedding[batch_indices, col_indices] = masked_audio_in_features.to(final_embedding.dtype)
         final_input_ids[batch_indices, col_indices] = audio_in_token_idx
         if not skip_labels:
             final_labels[batch_indices, col_indices] = ignore_index
@@ -377,7 +377,7 @@ def merge_input_ids_with_audio_features(
             & (seq_indices <= audio_out_embed_ends.unsqueeze(1))
         )
         batch_indices = audio_out_batch_id[batch_indices]
-        final_embedding[batch_indices, col_indices] = audio_out_embed
+        final_embedding[batch_indices, col_indices] = audio_out_embed.to(final_embedding.dtype)
         final_input_ids[batch_indices, col_indices] = audio_out_token_idx
         if not skip_labels:
             final_labels[batch_indices, col_indices] = ignore_index
@@ -386,7 +386,7 @@ def merge_input_ids_with_audio_features(
     # Fill in the original text embeddings and labels
     batch_indices, non_audio_indices = torch.where(text_token_mask)
     text_to_overwrite = new_token_positions[batch_indices, non_audio_indices]
-    final_embedding[batch_indices, text_to_overwrite] = inputs_embeds[batch_indices, non_audio_indices]
+    final_embedding[batch_indices, text_to_overwrite] = inputs_embeds[batch_indices, non_audio_indices].to(final_embedding.dtype)
     if not skip_labels:
         final_labels[batch_indices, text_to_overwrite] = label_ids[batch_indices, non_audio_indices]
     final_input_ids[batch_indices, text_to_overwrite] = input_ids[batch_indices, non_audio_indices]

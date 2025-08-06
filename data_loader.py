@@ -79,6 +79,9 @@ class HiggsAudioDataset(Dataset):
         # Encode audio
         try:
             audio_tokens = self.audio_tokenizer.encode(audio_path)
+            # Ensure audio_tokens is on CPU to avoid device mismatch
+            if audio_tokens is not None and hasattr(audio_tokens, 'cpu'):
+                audio_tokens = audio_tokens.cpu()
         except Exception as e:
             logger.warning(f"Failed to encode audio {audio_path}: {e}")
             # Return None to skip this sample
@@ -116,10 +119,18 @@ class HiggsAudioDataset(Dataset):
         )
         input_tokens.extend(assistant_header)
         
+        # Sync label_tokens length with input_tokens
+        if label_tokens is not None:
+            # For assistant header part, set to -100 (no loss calculation)
+            label_tokens.extend([-100] * len(assistant_header))
+        else:
+            # If prepare_chatml_sample returns None, create all -100 labels
+            label_tokens = [-100] * len(input_tokens)
+        
         # Create dataset sample
         dataset_sample = ChatMLDatasetSample(
             input_ids=torch.LongTensor(input_tokens),
-            label_ids=torch.LongTensor(label_tokens) if label_tokens else None,
+            label_ids=torch.LongTensor(label_tokens),
             audio_ids_concat=audio_tokens if audio_tokens is not None else None,
             audio_ids_start=torch.tensor([0, audio_tokens.shape[1]]) if audio_tokens is not None else None,
             audio_waveforms_concat=None,

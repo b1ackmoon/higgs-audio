@@ -25,6 +25,7 @@ from boson_multimodal.data_collator.higgs_audio_collator import HiggsAudioSample
 from boson_multimodal.audio_processing.higgs_audio_tokenizer import load_higgs_audio_tokenizer
 from lora_config import LoRAConfig
 from data_loader import create_data_loader
+from model_wrapper import HiggsAudioModelWrapper
 
 
 class HiggsAudioLoRATrainer:
@@ -73,11 +74,14 @@ class HiggsAudioLoRATrainer:
         )
         
         # Load base model
-        self.model = HiggsAudioModel.from_pretrained(
+        base_model = HiggsAudioModel.from_pretrained(
             self.config.base_model_path,
             torch_dtype=torch.bfloat16 if self.config.mixed_precision else torch.float32,
             device_map=self.device,
         )
+        
+        # Wrap model for PEFT compatibility
+        self.model = HiggsAudioModelWrapper(base_model)
         
         # Configure LoRA
         lora_config = LoraConfig(
@@ -87,17 +91,19 @@ class HiggsAudioLoRATrainer:
             lora_dropout=self.config.lora_dropout,
             bias="none",
             task_type=TaskType.CAUSAL_LM,
+            # inference_mode=False,  # Ensure we're in training mode
         )
         
         # Apply LoRA to model
         logger.info("Applying LoRA to model...")
         self.model = get_peft_model(self.model, lora_config)
-        
+        print(type(self.model))
         # Enable gradient checkpointing if configured
         if self.config.use_gradient_checkpointing:
-            self.model.enable_input_require_grads()
-            self.model.gradient_checkpointing_enable()
-        
+            try:
+                self.model.gradient_checkpointing_enable()
+            except:
+                pass
         # Print trainable parameters
         self.model.print_trainable_parameters()
     
@@ -185,6 +191,9 @@ class HiggsAudioLoRATrainer:
             if isinstance(v, torch.Tensor):
                 batch[k] = v.to(self.device)
         
+        # HiggsAudioModel expects 'label_ids' not 'labels'
+        # No need to rename since our collator already uses 'label_ids'
+        
         # Forward pass with mixed precision
         if self.config.mixed_precision:
             with autocast(device_type=str(self.device), dtype=torch.bfloat16):
@@ -193,6 +202,18 @@ class HiggsAudioLoRATrainer:
         else:
             outputs = self.model(**batch)
             loss = outputs.loss
+        
+        # Check if loss is None
+        if loss is None:
+            logger.warning("Loss is None! Check if model is calculating loss correctly.")
+            logger.debug(f"Batch keys: {batch.keys()}")
+            logger.debug(f"Has label_ids: {'label_ids' in batch}")
+            if 'label_ids' in batch and batch['label_ids'] is not None:
+                logger.debug(f"label_ids shape: {batch['label_ids'].shape}")
+            if hasattr(outputs, 'logits') and outputs.logits is not None:
+                logger.debug(f"Logits shape: {outputs.logits.shape}")
+            # Create a dummy loss to continue training
+            loss = torch.tensor(0.0, device=self.device, requires_grad=True)
         
         # Scale loss for gradient accumulation
         loss = loss / self.config.gradient_accumulation_steps

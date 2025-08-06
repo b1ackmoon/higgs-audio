@@ -73,8 +73,12 @@ def get_default_lora_config():
 def get_pvc_lora_config():
     """Get configuration for Personal Voice Clone fine-tuning."""
     config = LoRAConfig()
-    config.lora_rank = 64  # Higher rank for better voice cloning
-    config.lora_alpha = 128
-    config.learning_rate = 5e-5  # Lower learning rate for fine-tuning
-    config.num_epochs = 20  # More epochs for better adaptation
+    config.lora_rank = 8  # Reduced rank to fit in 24GB memory
+    config.lora_alpha = 16
+    config.learning_rate = 1e-4  # Moderate learning rate
+    config.num_epochs = 10  # Reasonable epochs for testing
+    config.batch_size = 1  # Small batch size for memory
+    config.gradient_accumulation_steps = 8  # Effective batch size of 8
+    config.mixed_precision = True  # Enable for memory efficiency
+    config.gradient_checkpointing = True  # Save memory
     return config

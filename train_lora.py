@@ -215,24 +215,34 @@ def main():
     if args.dataset_path:
         config.dataset_path = args.dataset_path
     
-    config.validation_split = args.validation_split
-    config.lora_rank = args.lora_rank
-    config.lora_alpha = args.lora_alpha
-    config.lora_dropout = args.lora_dropout
-    config.learning_rate = args.learning_rate
-    config.num_epochs = args.num_epochs
-    config.batch_size = args.batch_size
-    config.gradient_accumulation_steps = args.gradient_accumulation_steps
-    config.warmup_steps = args.warmup_steps
-    config.max_grad_norm = args.max_grad_norm
-    config.output_dir = args.output_dir
-    config.final_model_dir = args.final_model_dir
-    config.device = args.device
-    config.mixed_precision = args.mixed_precision
-    config.use_gradient_checkpointing = args.gradient_checkpointing
-    config.logging_steps = args.logging_steps
-    config.save_steps = args.save_steps
-    config.eval_steps = args.eval_steps
+    # For PVC preset, only override if explicitly provided different from defaults
+    if args.preset != "pvc":
+        # For non-preset configs, apply all command line args
+        config.validation_split = args.validation_split
+        config.lora_rank = args.lora_rank
+        config.lora_alpha = args.lora_alpha
+        config.lora_dropout = args.lora_dropout
+        config.learning_rate = args.learning_rate
+        config.num_epochs = args.num_epochs
+        config.batch_size = args.batch_size
+        config.gradient_accumulation_steps = args.gradient_accumulation_steps
+        config.warmup_steps = args.warmup_steps
+        config.max_grad_norm = args.max_grad_norm
+        config.output_dir = args.output_dir
+        config.final_model_dir = args.final_model_dir
+        config.device = args.device
+        config.mixed_precision = args.mixed_precision
+        config.use_gradient_checkpointing = args.gradient_checkpointing
+        config.logging_steps = args.logging_steps
+        config.save_steps = args.save_steps
+        config.eval_steps = args.eval_steps
+    else:
+        # For PVC preset, only override essential paths and explicitly provided values
+        # Keep the preset's optimized values for training parameters
+        config.device = args.device
+        # Only override num_epochs if explicitly provided
+        if args.num_epochs != 10:  # Default value
+            config.num_epochs = args.num_epochs
     
     # Check CUDA availability
     if config.device == "cuda" and not torch.cuda.is_available():
