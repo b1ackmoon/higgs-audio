@@ -1,0 +1,54 @@
+# Personal Voice Clone (PVC) Training Configuration
+
+# Model paths
+base_model_path: "/root/autodl-tmp/Pretrained_Models/bosonai/higgs-audio-v2-generation-3B-base"
+audio_tokenizer_path: "/root/autodl-tmp/Pretrained_Models/bosonai/higgs-audio-v2-tokenizer"
+
+# Dataset
+dataset_path: "/root/higgs-audio/dataset.json"
+validation_split: 0.1
+
+# LoRA configuration
+lora:
+  rank: 64  # Higher rank for better voice cloning
+  alpha: 128  # Alpha = 2 * rank is a good default
+  dropout: 0.1
+  target_modules:  # Target layers for LoRA
+    - "q_proj"
+    - "v_proj"
+    - "k_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+# Training hyperparameters
+training:
+  learning_rate: 5e-5  # Lower LR for fine-tuning
+  num_epochs: 20  # More epochs for better adaptation
+  batch_size: 1  # Keep small due to memory constraints
+  gradient_accumulation_steps: 4  # Effective batch size = 4
+  warmup_steps: 100
+  max_grad_norm: 1.0
+  
+# Output paths
+output:
+  checkpoint_dir: "/root/higgs-audio/pvc_checkpoints"
+  final_model_dir: "/root/higgs-audio/pvc_output"
+  
+# Device and precision
+device:
+  type: "cuda"  # Use "cpu" if no GPU available
+  mixed_precision: true  # Enable for faster training
+  gradient_checkpointing: true  # Enable to save memory
+
+# Logging and checkpointing
+logging:
+  steps: 10  # Log every 10 steps
+  save_steps: 100  # Save checkpoint every 100 steps
+  eval_steps: 50  # Evaluate every 50 steps
+  
+# Audio generation settings
+audio:
+  max_length: 1024
+  sample_rate: 24000
