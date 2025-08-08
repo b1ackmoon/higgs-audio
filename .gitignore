@@ -200,3 +200,6 @@ result/
 
 # Ruff
 .ruff_cache/
+
+# enviroment
+conda_env/

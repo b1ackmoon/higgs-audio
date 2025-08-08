@@ -50,6 +50,15 @@ class LoRAConfig:
     max_audio_length: int = 1024
     audio_sample_rate: int = 24000
     
+    # Timbre loss settings
+    use_timbre_loss: bool = False
+    timbre_loss_weight: float = 0.1
+    timbre_loss_type: str = "l1"  # "l1" or "l2"
+    normalize_acoustic_features: bool = False
+    use_soft_codes_for_timbre: bool = True  # Use Gumbel-Softmax for differentiable code extraction
+    timbre_loss_warmup_steps: int = 0  # Number of steps before applying timbre loss
+    timbre_loss_temperature: float = 1.0  # Temperature for Gumbel-Softmax
+    
     def __post_init__(self):
         """Initialize target modules if not specified."""
         if self.target_modules is None:
@@ -81,4 +90,13 @@ def get_pvc_lora_config():
     config.gradient_accumulation_steps = 8  # Effective batch size of 8
     config.mixed_precision = True  # Enable for memory efficiency
     config.gradient_checkpointing = True  # Save memory
+    
+    # Enable timbre loss for voice cloning
+    config.use_timbre_loss = True
+    config.timbre_loss_weight = 0.5  # Higher weight for voice cloning
+    config.timbre_loss_type = "l1"
+    config.normalize_acoustic_features = False
+    config.use_soft_codes_for_timbre = True
+    config.timbre_loss_warmup_steps = 100  # Warmup before applying timbre loss
+    
     return config

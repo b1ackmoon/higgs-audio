@@ -26,6 +26,7 @@ from boson_multimodal.audio_processing.higgs_audio_tokenizer import load_higgs_a
 from lora_config import LoRAConfig
 from data_loader import create_data_loader
 from model_wrapper import HiggsAudioModelWrapper
+from timbre_loss import TimbreLossWithCodeExtraction
 
 
 class HiggsAudioLoRATrainer:
@@ -57,6 +58,18 @@ class HiggsAudioLoRATrainer:
         self.global_step = 0
         self.current_epoch = 0
         self.best_val_loss = float('inf')
+        
+        # Initialize timbre loss if enabled
+        self.timbre_loss_module = None
+        if config.use_timbre_loss:
+            logger.info("Initializing timbre loss module...")
+            self.timbre_loss_module = TimbreLossWithCodeExtraction(
+                audio_tokenizer=self.audio_tokenizer,
+                loss_type=config.timbre_loss_type,
+                normalize_features=config.normalize_acoustic_features,
+                use_soft_codes=config.use_soft_codes_for_timbre,
+            )
+            logger.info(f"Timbre loss enabled with weight: {config.timbre_loss_weight}")
     
     def _setup_model_and_tokenizers(self):
         """Setup model and tokenizers."""
@@ -177,14 +190,14 @@ class HiggsAudioLoRATrainer:
             num_training_steps=num_training_steps,
         )
     
-    def train_step(self, batch: Dict[str, torch.Tensor]) -> torch.Tensor:
+    def train_step(self, batch: Dict[str, torch.Tensor]) -> Dict[str, float]:
         """Single training step.
         
         Args:
             batch: Batch of data
         
         Returns:
-            Loss value
+            Dictionary containing loss values
         """
         # Move batch to device
         for k, v in batch.items():
@@ -198,13 +211,13 @@ class HiggsAudioLoRATrainer:
         if self.config.mixed_precision:
             with autocast(device_type=str(self.device), dtype=torch.bfloat16):
                 outputs = self.model(**batch)
-                loss = outputs.loss
+                ce_loss = outputs.loss
         else:
             outputs = self.model(**batch)
-            loss = outputs.loss
+            ce_loss = outputs.loss
         
         # Check if loss is None
-        if loss is None:
+        if ce_loss is None:
             logger.warning("Loss is None! Check if model is calculating loss correctly.")
             logger.debug(f"Batch keys: {batch.keys()}")
             logger.debug(f"Has label_ids: {'label_ids' in batch}")
@@ -213,18 +226,68 @@ class HiggsAudioLoRATrainer:
             if hasattr(outputs, 'logits') and outputs.logits is not None:
                 logger.debug(f"Logits shape: {outputs.logits.shape}")
             # Create a dummy loss to continue training
-            loss = torch.tensor(0.0, device=self.device, requires_grad=True)
+            ce_loss = torch.tensor(0.0, device=self.device, requires_grad=True)
+        
+        # Initialize loss components
+        timbre_loss = torch.tensor(0.0, device=self.device)
+        timbre_info = {}
+        
+        # Calculate timbre loss if enabled and past warmup
+        if (self.timbre_loss_module is not None and 
+            self.global_step >= self.config.timbre_loss_warmup_steps):
+            
+            try:
+                # Extract audio features from batch if available
+                target_audio = batch.get('audio_features', None)
+                
+                if target_audio is not None and hasattr(outputs, 'logits'):
+                    # Get audio token predictions from logits
+                    # We need to extract the audio token predictions
+                    logits = outputs.logits
+                    
+                    # Find audio token positions using audio_out_mask
+                    audio_out_mask = batch.get('audio_out_mask', None)
+                    
+                    if audio_out_mask is not None:
+                        # Extract audio logits
+                        audio_logits = logits[audio_out_mask]
+                        
+                        if audio_logits.numel() > 0:
+                            # Compute timbre loss
+                            timbre_loss, timbre_info = self.timbre_loss_module(
+                                logits=audio_logits.unsqueeze(0),  # Add batch dimension
+                                target_audio=target_audio,
+                                temperature=self.config.timbre_loss_temperature,
+                            )
+                            
+                            # Apply loss weight
+                            timbre_loss = timbre_loss * self.config.timbre_loss_weight
+                        
+            except Exception as e:
+                logger.warning(f"Failed to compute timbre loss: {e}")
+                timbre_loss = torch.tensor(0.0, device=self.device)
+        
+        # Combine losses
+        total_loss = ce_loss + timbre_loss
         
         # Scale loss for gradient accumulation
-        loss = loss / self.config.gradient_accumulation_steps
+        total_loss = total_loss / self.config.gradient_accumulation_steps
         
         # Backward pass
         if self.scaler:
-            self.scaler.scale(loss).backward()
+            self.scaler.scale(total_loss).backward()
         else:
-            loss.backward()
+            total_loss.backward()
         
-        return loss.item() * self.config.gradient_accumulation_steps
+        # Prepare return values
+        loss_dict = {
+            'total_loss': total_loss.item() * self.config.gradient_accumulation_steps,
+            'ce_loss': ce_loss.item(),
+            'timbre_loss': timbre_loss.item(),
+        }
+        loss_dict.update(timbre_info)
+        
+        return loss_dict
     
     @torch.no_grad()
     def validate(self) -> float:
@@ -313,8 +376,8 @@ class HiggsAudioLoRATrainer:
                 batch_dict = asdict(batch)
                 
                 # Training step
-                loss = self.train_step(batch_dict)
-                accumulated_loss += loss
+                loss_dict = self.train_step(batch_dict)
+                accumulated_loss += loss_dict['total_loss']
                 accumulation_counter += 1
                 
                 # Update weights after gradient accumulation
@@ -348,17 +411,33 @@ class HiggsAudioLoRATrainer:
                     accumulated_loss = 0
                     
                     # Update progress bar
-                    progress_bar.set_postfix({
+                    postfix_dict = {
                         "loss": f"{avg_loss:.4f}",
                         "lr": f"{self.scheduler.get_last_lr()[0]:.2e}"
-                    })
+                    }
+                    
+                    # Add timbre loss to progress bar if enabled
+                    if self.config.use_timbre_loss and self.global_step >= self.config.timbre_loss_warmup_steps:
+                        if 'timbre_loss' in loss_dict:
+                            postfix_dict["t_loss"] = f"{loss_dict['timbre_loss']:.4f}"
+                    
+                    progress_bar.set_postfix(postfix_dict)
                     
                     # Logging
                     if self.global_step % self.config.logging_steps == 0:
-                        logger.info(
+                        log_msg = (
                             f"Step {self.global_step}: loss={avg_loss:.4f}, "
                             f"lr={self.scheduler.get_last_lr()[0]:.2e}"
                         )
+                        
+                        # Add detailed loss breakdown if timbre loss is enabled
+                        if self.config.use_timbre_loss and 'ce_loss' in loss_dict:
+                            log_msg += (
+                                f", ce_loss={loss_dict['ce_loss']:.4f}, "
+                                f"timbre_loss={loss_dict['timbre_loss']:.4f}"
+                            )
+                        
+                        logger.info(log_msg)
                     
                     # Save checkpoint
                     if self.global_step % self.config.save_steps == 0:
