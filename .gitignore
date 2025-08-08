@@ -203,3 +203,10 @@ result/
 
 # enviroment
 conda_env/
+
+# weight
+pvc_checkpoints/
+pvc_output/
+
+# result
+*results/

@@ -33,7 +33,7 @@ class LoRAConfig:
     final_model_dir: str = "/root/higgs-audio/pvc_output"
     
     # Dataset
-    dataset_path: str = "/root/higgs-audio/dataset.json"
+    dataset_path: str = "/root/higgs-audio/dataset_new.json"
     validation_split: float = 0.1
     
     # Device and precision

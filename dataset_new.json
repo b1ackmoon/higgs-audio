@@ -1,0 +1,5462 @@
+{
+  "data": [
+    {
+      "id": "nezha_emotion_0001",
+      "text": " 这次物理竞赛我竟然进复赛了，简直太开心了！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0001.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0002",
+      "text": " 哇，这个解题思路太巧妙了，我怎么就没想到呢！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0002.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0003",
+      "text": " 我终于搞懂了老师上课讲的那个知识点，超有成就感。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0003.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0004",
+      "text": " 哈哈哈，我的论文被评为优秀范文了，努力没白费！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0004.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0005",
+      "text": " 太棒了，辩论赛我们队赢了，每个队友都发挥得很好。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0005.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0006",
+      "text": " 没想到我的作品能在校园艺术节上展出，真的好激动。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0006.wav",
+      "duration": 3.19,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0007",
+      "text": " 我最近背单词的效率超高，感觉离目标又近了一步。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0007.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0008",
+      "text": " 收到理想大学的夏令营通知了，感觉梦想触手可及！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0008.wav",
+      "duration": 3.22,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0009",
+      "text": " 这次月考我进步了十多名，感觉所有的辛苦都值了。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0009.wav",
+      "duration": 3.28,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0010",
+      "text": "这个实验的结果和我们预测的完全一样，真是太神奇了。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0010.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0011",
+      "text": "我发现了一个超棒的学习APP，感觉新世界大门打开了。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0011.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0012",
+      "text": "耶！小组作业拿到了最高分，我们的合作非常成功。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0012.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0013",
+      "text": "我居然能流利地和外国人对话了，学了这么久总算有回报。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0013.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0014",
+      "text": "这本书太有意思了，我一口气读了好几章，停不下来。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0014.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0015",
+      "text": "编程作业调试成功的那一刻，我差点在寝室里叫出来。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0015.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0016",
+      "text": "校长在开学典礼上表扬我了，感觉整个人都在发光。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0016.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0017",
+      "text": "我好像找到适合自己的学习方法了，最近状态越来越好。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0017.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0018",
+      "text": "历史课上的角色扮演活动太有趣了，我学到了超多东西。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0018.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0019",
+      "text": "我们班的平均分这次考了全年级第一，大家都超开心的。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0019.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0020",
+      "text": "终于看懂了这本哲学书里的一小部分，感觉智商都提升了。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0020.wav",
+      "duration": 3.19,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0021",
+      "text": "天啊，我的画被学校官网选中当封面了，我要截图纪念！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0021.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0022",
+      "text": "这次社会实践活动真的很有意义，认识了很多厉害的人。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0022.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0023",
+      "text": "我好像有点开窍了，数学题做得越来越顺手了。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0023.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0024",
+      "text": "申请的那个社团通过了，以后可以和大家一起学习进步了。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0024.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0025",
+      "text": "哇，这个纪录片拍得太好了，让我对历史产生了浓厚兴趣。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0025.wav",
+      "duration": 3.47,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0026",
+      "text": "我写的代码跑通了，而且效率比预想的还要高！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0026.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0027",
+      "text": "老师夸我的作文有思想深度，听了之后心里美滋滋的。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0027.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0028",
+      "text": "音乐课上我完美地弹下了那首很难的曲子，太棒了！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0028.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0029",
+      "text": "这个化学反应的现象好壮观，我一定要把它记录下来。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0029.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0030",
+      "text": "我做的模型在科技比赛里获奖了，感觉自己超厉害的。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0030.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0031",
+      "text": "背完了一整本单词书，这种感觉真的难以言喻！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0031.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0032",
+      "text": "我新写的这篇小说开头自己超满意，灵感停不下来。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0032.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0033",
+      "text": "搞定了，这个复杂的公式我终于推导出来了！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0033.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0034",
+      "text": "哈哈，我就知道这个方法可行，问题解决了！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0034.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0035",
+      "text": "绝了，这个学习方法让我效率翻倍！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0035.wav",
+      "duration": 2.34,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0036",
+      "text": "这次演讲非常成功，获得了满堂彩！",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0036.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0037",
+      "text": "我竟然独立完成了一个小项目，太有成就感了。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0037.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0038",
+      "text": "和学霸讨论之后茅塞顿开，感觉问题都清晰了。",
+      "scene": "学习与成长",
+      "emotion": "兴奋喜悦",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0038.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0039",
+      "text": " 别吵，我正在思考这道物理题的关键步骤。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0039.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0040",
+      "text": " 噓，让我安静地看完这一章，马上就到关键部分了。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0040.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0041",
+      "text": " 等一下，我先把这个实验数据记录下来，不能出差错。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0041.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0042",
+      "text": " 这篇论文的逻辑必须严谨，我得再检查一遍参考文献。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0042.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0043",
+      "text": " 距离考试没几天了，我必须抓紧每分每秒复习。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0043.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0044",
+      "text": " 这个模型细节很多，我要静下心来仔细拼装。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0044.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0045",
+      "text": " 我在练字，心要静，手要稳，不能急于求成。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0045.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0046",
+      "text": " 老师讲的重点我得赶紧记下来，好记性不如烂笔头。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0046.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0047",
+      "text": " 现在是我的专注学习时间，请暂时不要打扰我。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0047.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0048",
+      "text": "这段代码逻辑有点复杂，我需要集中精神理清思路。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0048.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0049",
+      "text": "我在做听力训练，你先别跟我说话，拜托了。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0049.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0050",
+      "text": "为了明天的演讲，我必须把稿子背得滚瓜烂熟。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0050.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0051",
+      "text": "这个问题不搞懂我睡不着觉，我一定要弄明白。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0051.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0052",
+      "text": "我正在分析这首古诗的意境，需要完全沉浸进去。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0052.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0053",
+      "text": "画这张设计图需要绝对的耐心和细心，不能分神。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0053.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0054",
+      "text": "我正在给这个化学方程式做配平，得一个个数清楚。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0054.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0055",
+      "text": "先不聊了，我得把今天的学习计划完成了再说。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0055.wav",
+      "duration": 2.25,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0056",
+      "text": "我在复盘这次的错题，要确保以后不再犯同样的错误。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0056.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0057",
+      "text": "我要把这些知识点在脑子里过一遍，形成体系。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0057.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0058",
+      "text": "背这篇课文的时候，我在想象作者当时的心情。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0058.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0059",
+      "text": "我在练习速写，需要捕捉模特瞬间的神态。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0059.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0060",
+      "text": "让我把这个乐谱的指法再练习几遍，直到完美。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0060.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0061",
+      "text": "这个项目计划书的细节必须敲定，不能有任何疏漏。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0061.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0062",
+      "text": "我在看一部很严肃的纪录片，需要深入思考。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0062.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0063",
+      "text": "我正在整理笔记，把重点内容都标记出来。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0063.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0064",
+      "text": "我在进行一个很重要的计算，不能被打断。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0064.wav",
+      "duration": 2.5,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0065",
+      "text": "请别碰我的实验器材，每一步操作都要精确。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0065.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0066",
+      "text": "我在构思作文的整体框架，这决定了文章的成败。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0066.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0067",
+      "text": "我正在进行冥想，清空大脑才能更好地学习。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0067.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0068",
+      "text": "这一笔画错了整幅画就毁了，我得屏住呼吸。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0068.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0069",
+      "text": "我在仔细阅读考试大纲，确保复习没有遗漏。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0069.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0070",
+      "text": "好了，我要开始学习了，手机先放一边。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0070.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0071",
+      "text": "别催我，我在检查作业，不想交上去有错。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0071.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0072",
+      "text": "这个定义很关键，我必须理解透彻。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0072.wav",
+      "duration": 2.27,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0073",
+      "text": "我在练琴，这一段的情感处理很重要。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0073.wav",
+      "duration": 2.36,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0074",
+      "text": "我在做笔记，要把这些零散的知识点串起来。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0074.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0075",
+      "text": "我正在专心致志地做一件事，请勿打扰。",
+      "scene": "学习与成长",
+      "emotion": "专注认真",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0075.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0076",
+      "text": " 老师，这道题我还是没听懂，您能再讲一遍吗？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0076.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0077",
+      "text": " 为什么这个公式推导到这里，就突然变成了这样？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0077.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0078",
+      "text": " 我有点不明白，这个实验结果为什么和理论值差这么多。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0078.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0079",
+      "text": " 我感觉我复习得很全面了，为什么考试成绩还是不理想？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0079.wav",
+      "duration": 3.28,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0080",
+      "text": " 我真的搞不懂，这篇文章到底想表达什么中心思想？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0080.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0081",
+      "text": " 明明步骤都一样，为什么我做出来的结果就是错的？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0081.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0082",
+      "text": " 我有点迷茫，不知道现在应该优先提升哪个科目。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0082.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0083",
+      "text": " 大家好像都听懂了，就我一个人还云里雾里的。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0083.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0084",
+      "text": " 这个单词有好几个意思，在句子里到底该怎么翻译？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0084.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0085",
+      "text": "我不理解，为什么作者要在这里安排这样一个情节？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0085.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0086",
+      "text": "查了好多资料，但对这个历史事件的看法还是模棱两可。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0086.wav",
+      "duration": 3.29,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0087",
+      "text": "这段代码为什么一直报错？我检查了好几遍也看不出问题。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0087.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0088",
+      "text": "我努力去做了，但感觉自己好像总也达不到要求。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0088.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0089",
+      "text": "这个概念太抽象了，我脑子里一点具体的画面都没有。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0089.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0090",
+      "text": "我是不是努力的方向错了？感觉越学越糊涂了。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0090.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0091",
+      "text": "几何辅助线到底该怎么添？我总是想不到最关键的那条。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0091.wav",
+      "duration": 3.6,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0092",
+      "text": "我不明白，为什么我的建议在小组讨论里总被忽略？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0092.wav",
+      "duration": 3.22,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0093",
+      "text": "我该怎么做才能提高我的阅读理解能力呢？好困惑。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0093.wav",
+      "duration": 3.1,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0094",
+      "text": "这两种语法到底有什么区别？我感觉用起来都一样。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0094.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0095",
+      "text": "这个艺术流派的特点是什么？我看了半天也没看出来。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0095.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0096",
+      "text": "为什么他能学得那么轻松，而我却这么费劲？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0096.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0097",
+      "text": "我不太懂，职业规划对我现在来说是不是太早了？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0097.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0098",
+      "text": "这个化学反应的原理是什么？书上的解释太复杂了。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0098.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0099",
+      "text": "我有点想不通，为什么要花那么多时间在刷题上。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0099.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0100",
+      "text": "我真的不知道错了哪里，可以帮我看看我的步骤吗？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0100.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0101",
+      "text": "我对未来感到很迷茫，不知道自己喜欢什么，擅长什么。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0101.wav",
+      "duration": 3.22,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0102",
+      "text": "这个问题我想了很久，但还是找不到答案，好难受。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0102.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0103",
+      "text": "为什么按照教程操作，我的软件还是安装失败了？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0103.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0104",
+      "text": "我不确定我的理解是否正确，想找个人讨论一下。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0104.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0105",
+      "text": "这幅画的构图好奇怪，我不太能理解它的美感。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0105.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0106",
+      "text": "所以，这个结论到底是怎么得出来的？过程太跳跃了。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0106.wav",
+      "duration": 3.33,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0107",
+      "text": "我真的尽力了，但好像还是无法理解这个理论。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0107.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0108",
+      "text": "为什么我总是记不住这些历史年份和事件？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0108.wav",
+      "duration": 2.27,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0109",
+      "text": "我有点糊涂了，这几个概念好像都差不多。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0109.wav",
+      "duration": 2.23,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0110",
+      "text": "这到底是怎么回事？我完全摸不着头脑。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0110.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0111",
+      "text": "我想不通，为什么要这样设计这个实验？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0111.wav",
+      "duration": 2.27,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0112",
+      "text": "我不理解，这个人物的行为逻辑到底是什么？",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0112.wav",
+      "duration": 2.3,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0113",
+      "text": "这条路真的适合我吗？我心里一点底都没有。",
+      "scene": "学习与成长",
+      "emotion": "困惑不解",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0113.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0114",
+      "text": " 完了，这次考试肯定考砸了，好多题都不会做。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0114.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0115",
+      "text": " 为什么我花了那么多时间，成绩还是提不上去？",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0115.wav",
+      "duration": 2.48,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0116",
+      "text": " 看到大家都在进步，我感觉压力好大，快喘不过气了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0116.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0117",
+      "text": " 这次的作业太难了，我可能真的完不成了，好烦。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0117.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0118",
+      "text": " 我真的好笨，这么简单的题目，别人都会就我不会。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0118.wav",
+      "duration": 3.29,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0119",
+      "text": " 我感觉自己什么都做不好，一点信心都没有了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0119.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0120",
+      "text": " 又没考好，我真的不知道该怎么跟爸妈交代了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0120.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0121",
+      "text": " 我的努力是不是一点用都没有？感觉好绝望。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0121.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0122",
+      "text": " 一想到明天要公布成绩，我现在就开始心慌了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0122.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0123",
+      "text": "我真的不想再学了，感觉再怎么努力也追不上了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0123.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0124",
+      "text": "这次演讲我搞砸了，在台上大脑一片空白，好丢人。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0124.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0125",
+      "text": "为什么我总是在关键时刻掉链子？我讨厌这样的自己。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0125.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0126",
+      "text": "我感觉自己被困住了，找不到前进的方向，好焦虑。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0126.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0127",
+      "text": "这次比赛我们队输了，感觉是我的失误拖累了大家。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0127.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0128",
+      "text": "堆积如山的作业让我觉得好累，真的不想动了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0128.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0129",
+      "text": "我的基础太差了，现在才努力是不是已经太晚了？",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0129.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0130",
+      "text": "我害怕让老师和父母失望，这种感觉太难受了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0130.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0131",
+      "text": "我真的受不了了，每天都是考试和排名，压力太大了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0131.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0132",
+      "text": "我好像进入了瓶颈期，无论怎么努力都无法突破。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0132.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0133",
+      "text": "我很担心我的未来，如果考不上好大学该怎么办？",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0133.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0134",
+      "text": "我一看到数学题就头疼，打心底里感到抗拒。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0134.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0135",
+      "text": "这次又被批评了，感觉自己一无是处，好难过。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0135.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0136",
+      "text": "看着日历一天天过去，我的焦虑感也越来越重。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0136.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0137",
+      "text": "我真的好累，身心俱疲，想找个地方大哭一场。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0137.wav",
+      "duration": 3.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0138",
+      "text": "我害怕失败，甚至不敢去尝试新的东西了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0138.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0139",
+      "text": "为什么他可以那么优秀，我却这么平庸？",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0139.wav",
+      "duration": 2.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0140",
+      "text": "我真的不想面对现实，只想逃避这一切。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0140.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0141",
+      "text": "我的脑子乱成一团麻，什么都学不进去。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0141.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0142",
+      "text": "这次考试我退步了好多，感觉天都要塌下来了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0142.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0143",
+      "text": "我可能真的没有这方面的天赋吧，还是放弃算了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0143.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0144",
+      "text": "我付出了这么多，为什么结果还是这样？",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0144.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0145",
+      "text": "一想到还有那么多书没看，我就焦虑得睡不着。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0145.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0146",
+      "text": "我真的要崩溃了，能不能让我一个人静一静。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0146.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0147",
+      "text": "我对自己太失望了，连这点小事都做不好。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0147.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0148",
+      "text": "我真的学不进去了，脑子完全不转了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0148.wav",
+      "duration": 2.5,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0149",
+      "text": "这次彻底完了，我肯定要被叫家长了。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0149.wav",
+      "duration": 2.21,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0150",
+      "text": "我感觉自己快要被压力压垮了，好想放弃。",
+      "scene": "学习与成长",
+      "emotion": "沮丧焦虑",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0150.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0151",
+      "text": " 太好了，周末我们约好一起去看那部期待已久的电影！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0151.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0152",
+      "text": " 哇，你居然也喜欢这个乐队？我们下次一起去音乐节吧！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0152.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0153",
+      "text": " 生日派对的邀请函收到了，我已经开始想穿什么衣服了。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0153.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0154",
+      "text": " 哈哈，我们一起组队开黑吧，今晚一定要打个通宵！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0154.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0155",
+      "text": " 这个周五晚上有流星雨，我们约好去山顶看，好浪漫。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0155.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0156",
+      "text": " 我超喜欢的那个明星要来我们城市开演唱会了，必须抢票！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0156.wav",
+      "duration": 3.13,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0157",
+      "text": " 假期终于要来了，我已经迫不及待想出去旅行了。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0157.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0158",
+      "text": " 你做的这个攻略太棒了，我已经开始期待这次的旅行了！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0158.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0159",
+      "text": " 太棒了！我们竟然都收到了同一个夏令营的录取通知！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0159.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0160",
+      "text": "下午的篮球赛我们班肯定能赢，我已经准备好去加油了。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0160.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0161",
+      "text": "听说新开的那家密室超好玩，我们找个时间一起去挑战吧？",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0161.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0162",
+      "text": "哇，你送我的这个礼物我太喜欢了，你怎么知道我想要它！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0162.wav",
+      "duration": 3.33,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0163",
+      "text": "哈哈，我们俩的想法真是不谋而合，就这么愉快地决定了！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0163.wav",
+      "duration": 3.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0164",
+      "text": "能和你成为朋友真是太好了，感觉每天都过得很开心。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0164.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0165",
+      "text": "终于等到你回消息了，快跟我说说你那边好玩的事情！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0165.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0166",
+      "text": "我买到了限量版的手办，等下拍给你看，超级酷！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0166.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0167",
+      "text": "周末的漫展你一定要来啊，我cos了我最喜欢的角色！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0167.wav",
+      "duration": 3.22,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0168",
+      "text": "我们一起策划的班级活动获得了老师的批准，太成功了！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0168.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0169",
+      "text": "想到马上就能见到你了，我从昨天晚上就开始兴奋了。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0169.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0170",
+      "text": "这个游戏的新版本更新了好多内容，我们快上线看看！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0170.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0171",
+      "text": "能和你分到一组真是太幸运了，合作一定会很愉快的。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0171.wav",
+      "duration": 3.1,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0172",
+      "text": "放学后我们一起去吃那家新开的甜品店吧，我请客！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0172.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0173",
+      "text": "我为你准备了一个惊喜，保证你看到了会非常开心的！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0173.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0174",
+      "text": "这个假期我们一起去海边吧，阳光、沙滩我来啦！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0174.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0175",
+      "text": "收到你的明信片了，字真好看，看得出来玩得很开心！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0175.wav",
+      "duration": 3.28,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0176",
+      "text": "哈哈，我们终于在一个城市上大学了，以后可以经常见了。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0176.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0177",
+      "text": "快看，我拍的这张合影是不是特别有感觉，太棒了！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0177.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0178",
+      "text": "跟你聊天总能让我忘记所有烦恼，感觉特别轻松。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0178.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0179",
+      "text": "我已经把我们的约定记在日历上了，一天天倒数着。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0179.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0180",
+      "text": "太好了，明天就可以见到好久不见的朋友们了！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0180.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0181",
+      "text": "想到等下的聚会就忍不住开心，肯定超热闹。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0181.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0182",
+      "text": "我们一起去看偶像的演唱会吧，票我来想办法！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0182.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0183",
+      "text": "终于放假了，我们可以尽情地玩了！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0183.wav",
+      "duration": 2.09,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0184",
+      "text": "这周的活动太期待了，我已经等不及了！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0184.wav",
+      "duration": 2.43,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0185",
+      "text": "走，我们去逛街吧，听说最近好多店在打折。",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0185.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0186",
+      "text": "我们去看电影吧，我超想看那部科幻大片！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0186.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0187",
+      "text": "快点快点，游戏马上就要开始了！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0187.wav",
+      "duration": 2.07,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0188",
+      "text": "耶！我们赢了，就知道我们是最棒的！",
+      "scene": "社交与娱乐",
+      "emotion": "高兴期待",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0188.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0189",
+      "text": " 哎，你听说了吗？隔壁班那两个人好像真的在一起了。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0189.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0190",
+      "text": " 快跟我说说，后来到底怎么样了？我好奇死了。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0190.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0191",
+      "text": " 真的假的？他居然敢在全校大会上做那种事？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0191.wav",
+      "duration": 2.5,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0192",
+      "text": " 我听说了一个惊天大秘密，你想不想知道是什么？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0192.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0193",
+      "text": " 你觉得老师今天突然发火，是不是因为那件事啊？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0193.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0194",
+      "text": " 他们俩最近怎么老是形影不离的，是不是有什么情况？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0194.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0195",
+      "text": " 我刚才好像看到他在操场跟一个女生说话，是谁啊？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0195.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0196",
+      "text": " 快看他们的朋友圈，发的照片好像在同一个地方。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0196.wav",
+      "duration": 2.12,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0197",
+      "text": " 所以，最后到底是谁告的密？有没有什么线索？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0197.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0198",
+      "text": "我就想知道，他俩到底是因为什么分手的？太突然了。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0198.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0199",
+      "text": "哎，你注意到没？他俩今天穿的好像是情侣装。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0199.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0200",
+      "text": "我闻到了一丝八卦的味道，快从实招来！",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0200.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0201",
+      "text": "别卖关子了，赶紧说啊，到底发生了什么事？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0201.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0202",
+      "text": "我猜，他这次考试退步，肯定是因为最近沉迷游戏。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0202.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0203",
+      "text": "新来的那个转校生，你有没有去打听一下他的来头？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0203.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0204",
+      "text": "话说，你知道为什么那个社团突然解散了吗？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0204.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0205",
+      "text": "我觉得这件事情背后肯定没有那么简单，必有蹊跷。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0205.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0206",
+      "text": "他们俩的关系好像很微妙，让人忍不住想探究一下。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0206.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0207",
+      "text": "快告诉我，你是不是知道了什么我不知道的内幕消息？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0207.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0208",
+      "text": "你看，他俩又在用奇怪的眼神交流了，肯定有事。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0208.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0209",
+      "text": "我就静静地看着你，等你把你知道的都告诉我。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0209.wav",
+      "duration": 2.34,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0210",
+      "text": "那个传闻到底是不是真的？给我一个准确的说法。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0210.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0211",
+      "text": "我对他们的故事充满了好奇，简直可以写本小说了。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0211.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0212",
+      "text": "所以，他送给她的那个礼物，到底代表什么意思？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0212.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0213",
+      "text": "你看到刚才群里撤回的那条消息了吗？是什么内容？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0213.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0214",
+      "text": "我不信，这里面肯定有隐情，你快点告诉我吧。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0214.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0215",
+      "text": "我总觉得他有什么事情瞒着我们，行为很可疑。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0215.wav",
+      "duration": 2.5,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0216",
+      "text": "你有没有发现，最近学校论坛上关于他的帖子特别多。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0216.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0217",
+      "text": "他们的聊天记录你看了吗？有没有什么猛料？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0217.wav",
+      "duration": 2.32,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0218",
+      "text": "我对这个谜题的答案感到非常好奇，快揭晓吧。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0218.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0219",
+      "text": "你觉得他俩谁会先主动开口表白？我赌一包辣条。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0219.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0220",
+      "text": "悄悄告诉你，我发现了一个秘密基地。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0220.wav",
+      "duration": 2.07,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0221",
+      "text": "哎，你知道那个谁的秘密账号是什么吗？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0221.wav",
+      "duration": 2.05,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0222",
+      "text": "快说快说，我保证不告诉别人。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0222.wav",
+      "duration": 2.09,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0223",
+      "text": "他们俩之间是不是有什么我们不知道的约定？",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0223.wav",
+      "duration": 2.36,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0224",
+      "text": "我猜这里面肯定有故事，快讲给我听听。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0224.wav",
+      "duration": 2.0,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0225",
+      "text": "所以，真相到底是什么？我等不及了。",
+      "scene": "社交与娱乐",
+      "emotion": "八卦好奇",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0225.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0226",
+      "text": " 为什么你们出去玩都不叫我？是不是觉得我很多余？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0226.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0227",
+      "text": " 我以为我们是最好的朋友，没想到你竟然在背后那么说我。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0227.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0228",
+      "text": " 本来满心欢喜地准备了礼物，结果你好像一点也不喜欢。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0228.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0229",
+      "text": " 我真的不明白，我到底做错了什么，你为什么要这样对我？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0229.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0230",
+      "text": " 说好了要一起来的，结果最后只有我一个人在这里等。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0230.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0231",
+      "text": " 我发的动态他从来都不点赞，是不是把我屏蔽了？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0231.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0232",
+      "text": " 感觉在你们的圈子里，我好像永远都是个局外人。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0232.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0233",
+      "text": " 我那么相信你，你却欺骗了我，我真的好失望。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0233.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0234",
+      "text": " 看到你们笑得那么开心，我却一点也融入不进去。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0234.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0235",
+      "text": "原来在你心里，我根本没有那么重要，是我自作多情了。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0235.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0236",
+      "text": "我只是想跟你分享我的喜悦，你为什么总是一副不耐烦的样子？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0236.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0237",
+      "text": "我真的很难过，我们之间的友谊为什么会变成现在这样？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0237.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0238",
+      "text": "这次吵架明明不是我的错，为什么最后道歉的人却是我？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0238.wav",
+      "duration": 3.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0239",
+      "text": "我感觉自己被全世界抛弃了，没有人理解我。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0239.wav",
+      "duration": 2.29,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0240",
+      "text": "精心策划的聚会，结果大家好像都玩得不是很开心。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0240.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0241",
+      "text": "我把你当成最重要的朋友，你却有事都瞒着我。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0241.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0242",
+      "text": "为什么他可以跟别人聊得那么开心，对我却总是爱答不理？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0242.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0243",
+      "text": "我真的受够了，每次都是我主动，我也会累的。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0243.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0244",
+      "text": "演唱会的票没有抢到，感觉整个世界都灰暗了。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0244.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0245",
+      "text": "我期待了那么久的旅行，最后却因为天气原因取消了。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0245.wav",
+      "duration": 3.42,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0246",
+      "text": "为什么你们宁愿相信一个外人，也不愿意相信我的解释？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0246.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0247",
+      "text": "我感觉自己就像一个小丑，在你面前所有的努力都像个笑话。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0247.wav",
+      "duration": 3.6,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0248",
+      "text": "我真的不想再这样下去了，这段关系让我觉得好累。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0248.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0249",
+      "text": "你们聊的话题我根本插不上嘴，只能在旁边尴尬地笑。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0249.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0250",
+      "text": "我以为你会站在我这边，没想到你也是他们中的一员。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0250.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0251",
+      "text": "这次我真的被伤到了，可能需要很长时间才能缓过来。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0251.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0252",
+      "text": "我给你发了那么多消息，你为什么一条都不回我？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0252.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0253",
+      "text": "为什么每次受伤的总是我？我真的想不通。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0253.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0254",
+      "text": "看着空荡荡的房间，才发现原来一直都是我一厢情愿。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0254.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0255",
+      "text": "我真的好想回到过去，那时候的我们是多么的要好。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0255.wav",
+      "duration": 3.35,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0256",
+      "text": "我付出了真心，却换来了这样的结果，太不公平了。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0256.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0257",
+      "text": "我真的不想再强颜欢笑了，我就是不开心。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0257.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0258",
+      "text": "为什么你们都有人陪，而我总是孤单一个？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0258.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0259",
+      "text": "我真的好傻，竟然会相信你的那些承诺。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0259.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0260",
+      "text": "算了，反正我在不在也无所谓。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0260.wav",
+      "duration": 1.69,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0261",
+      "text": "我真是受够了，你们从来都不在乎我的感受。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0261.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0262",
+      "text": "我不明白，为什么友情会这么脆弱？",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0262.wav",
+      "duration": 2.07,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0263",
+      "text": "原来，这一切都只是我以为的而已。",
+      "scene": "社交与娱乐",
+      "emotion": "失落委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0263.wav",
+      "duration": 2.09,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0264",
+      "text": " 啊，好无聊啊，有什么好玩的事情可以做吗？",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0264.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0265",
+      "text": " 这个周末好没意思，什么事都不想干，只想躺着。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0265.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0266",
+      "text": " 这个综艺节目越来越不好笑了，看得我快睡着了。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0266.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0267",
+      "text": " 你们聊的话题我一点兴趣都没有，好想早点回家。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0267.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0268",
+      "text": " 放假比上学还无聊，每天都不知道该干些什么。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0268.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0269",
+      "text": " 唉，这个游戏我已经玩腻了，有没有什么新游戏推荐？",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0269.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0270",
+      "text": " 我感觉自己快要发霉了，需要一点新鲜事来刺激一下。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0270.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0271",
+      "text": " 能不能别聊这个了，我听得耳朵都要起茧子了。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0271.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0272",
+      "text": " 我好困啊，感觉身体被掏空，只想瘫在沙发上。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0272.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0273",
+      "text": "这场聚会也太没劲了，还不如我一个人在家待着呢。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0273.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0274",
+      "text": "每天都是这些事，感觉生活就像一潭死水，毫无波澜。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0274.wav",
+      "duration": 3.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0275",
+      "text": "我现在什么都不想思考，只想让大脑放空一会儿。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0275.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0276",
+      "text": "这个派对好吵啊，我只想找个安静的角落待着。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0276.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0277",
+      "text": "唉，又是一个无所事事的下午，时间过得好慢。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0277.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0278",
+      "text": "我感觉自己已经是个废人了，连动一根手指的力气都没有。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0278.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0279",
+      "text": "你们慢慢玩吧，我实在是提不起什么精神了。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0279.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0280",
+      "text": "这部电影的节奏也太慢了吧，看得我哈欠连天。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0280.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0281",
+      "text": "我现在只想找张床，舒舒服服地睡上一整天。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0281.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0282",
+      "text": "我对这些活动真的没什么兴趣，可以不参加吗？",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0282.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0283",
+      "text": "你们好有活力啊，我感觉自己已经提前进入老年生活了。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0283.wav",
+      "duration": 3.37,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0284",
+      "text": "我现在处于贤者时间，对任何事情都提不起兴趣。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0284.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0285",
+      "text": "今天的阳光真好，好适合在草地上躺着什么都不干。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0285.wav",
+      "duration": 3.1,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0286",
+      "text": "我感觉自己快要被无聊吞噬了，谁来救救我。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0286.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0287",
+      "text": "我现在只想当一条咸鱼，翻个身都觉得费劲。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0287.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0288",
+      "text": "你们聊吧，我先眯一会儿，实在是太困了。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0288.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0289",
+      "text": "这有什么好玩的，感觉还不如刷几道题有意思。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0289.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0290",
+      "text": "我已经把所有能做的事情都做了一遍，还是觉得很无聊。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0290.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0291",
+      "text": "唉，我的青春好像就这样在无聊中慢慢耗尽了。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0291.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0292",
+      "text": "我现在只想静静，别问我静静是谁。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0292.wav",
+      "duration": 2.21,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0293",
+      "text": "我感觉自己就像一个没有感情的吃饭机器，好没劲。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0293.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0294",
+      "text": "别叫我了，我只想在我的世界里待着。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0294.wav",
+      "duration": 2.23,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0295",
+      "text": "我好懒啊，连外卖都懒得下楼去取。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0295.wav",
+      "duration": 2.21,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0296",
+      "text": "没意思，这些东西都看腻了。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0296.wav",
+      "duration": 2.2,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0297",
+      "text": "啊，好想就这样一直躺下去，什么都不用想。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0297.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0298",
+      "text": "这有什么好讨论的，反正结果都一样。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0298.wav",
+      "duration": 2.07,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0299",
+      "text": "我已经进入省电模式了，请不要打扰。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0299.wav",
+      "duration": 2.12,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0300",
+      "text": "感觉干什么都没劲，人生好艰难。",
+      "scene": "社交与娱乐",
+      "emotion": "无聊慵懒",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0300.wav",
+      "duration": 2.07,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0301",
+      "text": " 妈，谢谢你给我做的夜宵，每次都这么贴心。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0301.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0302",
+      "text": " 爸，你今天下班那么累了，还陪我一起散步。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0302.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0303",
+      "text": " 谢谢奶奶，您织的毛衣真好看，穿在身上暖暖的。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0303.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0304",
+      "text": " 有你们这样的家人，我感觉自己是世界上最幸福的人。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0304.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0305",
+      "text": " 虽然你平时总说我，但我知道你都是为了我好。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0305.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0306",
+      "text": " 今天回家看到你们都在，感觉一天的疲惫都消失了。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0306.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0307",
+      "text": " 谢谢你们，无论我做什么决定，你们总是支持我。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0307.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0308",
+      "text": " 能生在这样的家庭里，我觉得自己真的太幸运了。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0308.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0309",
+      "text": " 妈，你做的这道菜有我童年的味道，真好吃。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0309.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0310",
+      "text": "谢谢爸爸，你总是在我最需要的时候给我鼓励。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0310.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0311",
+      "text": "虽然我们偶尔会吵架，但我知道我们都深爱着对方。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0311.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0312",
+      "text": "谢谢你们为我付出的一切，我以后一定会好好报答你们。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0312.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0313",
+      "text": "我生病的时候，是你们无微不至地照顾我，我永远不会忘。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0313.wav",
+      "duration": 3.53,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0314",
+      "text": "每次我从学校回家，你们都会准备一大桌我爱吃的菜。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0314.wav",
+      "duration": 3.13,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0315",
+      "text": "爸爸的肩膀，是我心中最温暖最坚实的依靠。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0315.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0316",
+      "text": "妈妈的唠叨，现在听起来也觉得是一种幸福。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0316.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0317",
+      "text": "谢谢你们教会我如何成为一个善良、正直的人。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0317.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0318",
+      "text": "在这个家里，我感受到了无尽的爱和包容。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0318.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0319",
+      "text": "我爱你们，这句话虽然很少说，但一直在我心里。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0319.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0320",
+      "text": "爷爷给我讲的那些过去的故事，是我最宝贵的财富。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0320.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0321",
+      "text": "谢谢你们，让我可以 беззаботно (bez zabotno) 地追求自己的梦想。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0321.wav",
+      "duration": 3.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0322",
+      "text": "每当我遇到困难，总能想到家里是我的避风港。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0322.wav",
+      "duration": 2.48,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0323",
+      "text": "你们的理解和支持，是我前进的最大动力。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0323.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0324",
+      "text": "看着全家福上你们的笑脸，我心里就暖洋洋的。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0324.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0325",
+      "text": "今天是你的生日，希望你每天都像今天一样开心。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0325.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0326",
+      "text": "谢谢你们，给了我一个充满欢声笑语的童年。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0326.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0327",
+      "text": "我会努力成为你们的骄傲，让你们为我自豪。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0327.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0328",
+      "text": "你们的健康快乐，就是我最大的心愿。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0328.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0329",
+      "text": "谢谢你，哥哥，总是在我被欺负的时候保护我。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0329.wav",
+      "duration": 3.33,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0330",
+      "text": "妹妹，有你陪着我一起长大，真好。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0330.wav",
+      "duration": 2.43,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0331",
+      "text": "一家人围坐在一起吃饭聊天，就是最幸福的时光。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0331.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0332",
+      "text": "谢谢你们，让我明白了什么是家。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0332.wav",
+      "duration": 1.8,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0333",
+      "text": "我为能成为这个家的一份子而感到骄傲。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0333.wav",
+      "duration": 2.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0334",
+      "text": "谢谢你们的养育之恩，我会永远铭记在心。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0334.wav",
+      "duration": 2.27,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0335",
+      "text": "妈，您辛苦了，以后家务活我帮您分担。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0335.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0336",
+      "text": "爸，天冷了，您记得多穿件衣服。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0336.wav",
+      "duration": 2.29,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0337",
+      "text": "谢谢你，我的家人，你们是我的全世界。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0337.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0338",
+      "text": "回家的感觉真好，充满了温暖和安心。",
+      "scene": "日常生活与家庭",
+      "emotion": "感激温暖",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0338.wav",
+      "duration": 2.25,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0339",
+      "text": " 知道了知道了，你都说了八百遍了，烦不烦啊。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0339.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0340",
+      "text": " 行行行，都听你的，行了吧？别再说了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0340.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0341",
+      "text": " 嗯嗯，哦哦，好，我知道了，你忙你的吧。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0341.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0342",
+      "text": " 我没在听，你刚才说什么？算了，反正不重要。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0342.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0343",
+      "text": " 好了好了，我自己的事自己有分寸，不用你管。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0343.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0344",
+      "text": " 随便，都行，你看着办吧，我没意见。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0344.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0345",
+      "text": " 你能不能让我安静一会儿？我头都快被你念炸了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0345.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0346",
+      "text": " 就这点小事，有必要一直揪着不放吗？",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0346.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0347",
+      "text": " 我在忙呢，等下再说，别来烦我。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0347.wav",
+      "duration": 2.14,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0348",
+      "text": "你说的都对，行了吧？求你快闭嘴吧。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0348.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0349",
+      "text": "我不是那个意思，你怎么就听不明白呢？算了不说了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0349.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0350",
+      "text": "好好好，我错了，我错了行吧？真是服了你了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0350.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0351",
+      "text": "你怎么又来了？我不是说了我不想谈这个吗？",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0351.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0352",
+      "text": "啧，真麻烦，这点事都搞不定。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0352.wav",
+      "duration": 2.43,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0353",
+      "text": "我没空，你自己去弄吧，别什么事都找我。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0353.wav",
+      "duration": 2.5,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0354",
+      "text": "你爱怎么想就怎么想吧，我懒得跟你解释了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0354.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0355",
+      "text": "对对对，你最厉害，你最有理，行了吧？",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0355.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0356",
+      "text": "我在打游戏呢，没空理你，天大的事也等会儿再说。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0356.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0357",
+      "text": "你能不能别像个复读机一样，重复同样的话？",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0357.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0358",
+      "text": "我就这样了，你看不惯也没办法，改不了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0358.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0359",
+      "text": "你别管我，我想怎么样就怎么样，你管不着。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0359.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0360",
+      "text": "我在听着呢，就是不想说话而已，别大惊小怪的。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0360.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0361",
+      "text": "你说的这些大道理我都懂，能不能别再教育我了？",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0361.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0362",
+      "text": "我敷衍你？我没有啊，我不是一直在听着吗？",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0362.wav",
+      "duration": 2.3,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0363",
+      "text": "跟你说话真累，完全不在一个频道上。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0363.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0364",
+      "text": "我要睡觉了，有什么事明天再说吧，再见。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0364.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0365",
+      "text": "别碰我东西，跟你说了多少遍了，烦死了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0365.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0366",
+      "text": "快点快点，磨磨蹭蹭的，要迟到了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0366.wav",
+      "duration": 2.3,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0367",
+      "text": "我没心情，别跟我开玩笑，不好笑。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0367.wav",
+      "duration": 2.5,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0368",
+      "text": "你能不能别这么幼稚？多大的人了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0368.wav",
+      "duration": 2.14,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0369",
+      "text": "这有什么好大惊小怪的，真是少见多怪。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0369.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0370",
+      "text": "行了，我知道了，你别再强调了。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0370.wav",
+      "duration": 1.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0371",
+      "text": "嗯，然后呢？说重点，我没时间听废话。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0371.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0372",
+      "text": "随便你，反正我不在乎。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0372.wav",
+      "duration": 1.58,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0373",
+      "text": "我不想吃，你们吃吧，别管我。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0373.wav",
+      "duration": 2.43,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0374",
+      "text": "好吧好吧，我去做就是了，真是啰嗦。",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0374.wav",
+      "duration": 2.21,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0375",
+      "text": "你说的这些跟我有什么关系？",
+      "scene": "日常生活与家庭",
+      "emotion": "不耐烦敷衍",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0375.wav",
+      "duration": 1.76,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0376",
+      "text": " 我没有！你为什么总是不相信我说的，非要冤枉我？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0376.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0377",
+      "text": " 凭什么你们都觉得是我的错？你们根本就不了解情况！",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0377.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0378",
+      "text": " 我只是想跟你讲道理，你为什么总是觉得我在顶嘴？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0378.wav",
+      "duration": 3.1,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0379",
+      "text": " 这不是我的错，为什么每次都是我来承担后果？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0379.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0380",
+      "text": " 你从来都没有真正听过我的想法，只会一味地指责我。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0380.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0381",
+      "text": " 我真的受够了，在这个家里我一点发言权都没有吗？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0381.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0382",
+      "text": " 我不是故意的，我已经道歉了，你还想让我怎么样？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0382.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0383",
+      "text": " 你总是拿我跟别人家孩子比，你考虑过我的感受吗？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0383.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0384",
+      "text": " 我为了这个家也付出了很多，为什么你们都看不到？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0384.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0385",
+      "text": "我真的没有撒谎，为什么你们宁愿相信外人也不信我？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0385.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0386",
+      "text": "你能不能讲点道理？这件事明明就是你先挑起来的。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0386.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0387",
+      "text": "我只是发表我自己的看法，这也有错吗？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0387.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0388",
+      "text": "我真的快被你逼疯了，你能不能不要再无理取闹了？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0388.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0389",
+      "text": "我已经很努力了，为什么在你们眼里我永远都不够好？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0389.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0390",
+      "text": "我解释了这么多遍，你为什么就是不肯相信我？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0390.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0391",
+      "text": "你这样做真的很伤我的心，你知道吗？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0391.wav",
+      "duration": 2.12,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0392",
+      "text": "我再也不想跟你说话了，我们之间根本无法沟通。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0392.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0393",
+      "text": "我真的觉得很委屈，感觉自己做什么都是错的。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0393.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0394",
+      "text": "在你心里，我是不是永远都长不大，永远都需要你管着？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0394.wav",
+      "duration": 3.6,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0395",
+      "text": "你能不能别用这种命令的口气跟我说话，我很不舒服。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0395.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0396",
+      "text": "我需要的是你的理解和支持，而不是一味的打压和否定。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0396.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0397",
+      "text": "你根本就不尊重我，把我的隐私当成笑话讲给别人听。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0397.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0398",
+      "text": "我受够了这种不公平的待遇，我也是这个家的一份子！",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0398.wav",
+      "duration": 3.24,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0399",
+      "text": "你知不知道你刚才说的话有多伤人？我真的很难过。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0399.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0400",
+      "text": "我不是你的附属品，我有我自己的思想和人生。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0400.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0401",
+      "text": "为什么你总是要把你的想法强加在我的身上？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0401.wav",
+      "duration": 2.25,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0402",
+      "text": "我真的不想再吵了，我们能不能冷静一下好好谈谈？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0402.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0403",
+      "text": "我感觉自己快要窒息了，这个家让我觉得好压抑。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0403.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0404",
+      "text": "我真的好失望，我最亲近的人却最不理解我。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0404.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0405",
+      "text": "你能不能不要总是翻旧账？过去的事情就让它过去吧。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0405.wav",
+      "duration": 3.04,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0406",
+      "text": "我真的不知道该怎么做才能让你满意，我好累。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0406.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0407",
+      "text": "这不公平！你凭什么这么说我！",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0407.wav",
+      "duration": 2.0,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0408",
+      "text": "我说了不是我，你为什么就是不信！",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0408.wav",
+      "duration": 2.03,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0409",
+      "text": "你根本就不懂我，别用你的想法来揣测我。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0409.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0410",
+      "text": "我真的不想回家，不想面对你们的争吵。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0410.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0411",
+      "text": "我没错，我为什么要道歉？我就是不服气。",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0411.wav",
+      "duration": 2.48,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0412",
+      "text": "你能不能站在我的角度想一想？",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0412.wav",
+      "duration": 1.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0413",
+      "text": "我受够了，这个家我是一天也待不下去了！",
+      "scene": "日常生活与家庭",
+      "emotion": "争辩委屈",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0413.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0414",
+      "text": " 今天天气真好，我们一家人出去野餐吧。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0414.wav",
+      "duration": 2.61,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0415",
+      "text": " 晚上我们一起看电影吧，我下载了你最喜欢的那部。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0415.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0416",
+      "text": " 还是家里最舒服，什么都不用想，彻底放松。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0416.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0417",
+      "text": " 周末的早晨，在阳光下吃着妈妈做的早餐，真幸福。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0417.wav",
+      "duration": 3.37,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0418",
+      "text": " 我们好久没有一起出去玩了，计划一下下次的家庭旅行吧。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0418.wav",
+      "duration": 3.1,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0419",
+      "text": " 跟你们待在一起，就算什么都不做，也觉得很开心。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0419.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0420",
+      "text": " 爸，你泡的茶真好喝，有一种特别的清香。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0420.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0421",
+      "text": " 妈，我们一起去逛街吧，好久没给你买衣服了。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0421.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0422",
+      "text": " 晚饭后一家人一起散散步，聊聊天，感觉真好。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0422.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0423",
+      "text": "家里的猫懒洋洋地躺在沙发上，看着就觉得很治愈。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0423.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0424",
+      "text": "我喜欢听爷爷讲他年轻时候的故事，特别有意思。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0424.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0425",
+      "text": "周末能睡到自然醒，真的是一件太幸福的事情了。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0425.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0426",
+      "text": "今天我们来一场家庭游戏大赛怎么样？输的人洗碗。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0426.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0427",
+      "text": "家里的味道总是那么熟悉和温暖，让人感到安心。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0427.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0428",
+      "text": "我喜欢这种感觉，一家人各忙各的，但又在同一个空间里。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0428.wav",
+      "duration": 3.53,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0429",
+      "text": "没什么特别的事，就是想给你们打个电话，听听你们的声音。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0429.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0430",
+      "text": "我们一起动手，把家里打扫得干干净净，真有成就感。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0430.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0431",
+      "text": "一起窝在沙发里看电视，是我能想到的最惬意的事。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0431.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0432",
+      "text": "今天我们不点外卖了，我来下厨给你们露一手。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0432.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0433",
+      "text": "外面的世界再精彩，也不如家里的这碗热汤面。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0433.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0434",
+      "text": "听着窗外的雨声，在家里看书，感觉时间都慢下来了。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0434.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0435",
+      "text": "我们来翻翻以前的老照片吧，回忆一下过去的美好时光。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0435.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0436",
+      "text": "家，就是那个可以让我卸下所有防备和伪装的地方。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0436.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0437",
+      "text": "我喜欢周末的午后，阳光洒进房间，一切都那么安静美好。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0437.wav",
+      "duration": 3.76,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0438",
+      "text": "跟你一起做饭，虽然手忙脚乱，但是感觉很温馨。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0438.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0439",
+      "text": "我们来计划一下，怎么把我们的小花园布置得更漂亮。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0439.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0440",
+      "text": "今天就让我们一起虚度光阴吧，享受这难得的悠闲。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0440.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0441",
+      "text": "我喜欢闻刚晒过的被子上阳光的味道，那让我感到幸福。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0441.wav",
+      "duration": 3.22,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0442",
+      "text": "一家人整整齐齐，健健康康，就是最大的福气。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0442.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0443",
+      "text": "今天就赖在家里，哪儿也不去，享受这份宁静。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0443.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0444",
+      "text": "还是家里好，想干嘛就干嘛，无拘无束。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0444.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0445",
+      "text": "这种平淡又温馨的日常，我永远都不会厌倦。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0445.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0446",
+      "text": "我们一起听听音乐，放松一下吧。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0446.wav",
+      "duration": 2.0,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0447",
+      "text": "没什么比得上和家人在一起的时光了。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0447.wav",
+      "duration": 2.2,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0448",
+      "text": "感觉真放松，今天什么烦心事都不想了。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0448.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0449",
+      "text": "今天我们来个家庭合唱比赛吧，一定很有趣。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0449.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0450",
+      "text": "在院子里乘凉，看星星，聊着天，真舒服。",
+      "scene": "日常生活与家庭",
+      "emotion": "轻松惬意",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0450.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0451",
+      "text": " 我真的不知道未来该怎么办，对前途感到一片迷茫。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0451.wav",
+      "duration": 3.1,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0452",
+      "text": " 快要选专业了，我完全不知道自己喜欢什么，擅长什么。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0452.wav",
+      "duration": 3.29,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0453",
+      "text": " 我很担心，如果我考不上理想的大学，该怎么办？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0453.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0454",
+      "text": " 我感觉自己好像什么都做不好，对自己很没信心。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0454.wav",
+      "duration": 2.5,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0455",
+      "text": " 我的人际关系好像出了问题，不知道该怎么和同学相处。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0455.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0456",
+      "text": " 我很害怕，我做的这个决定是不是错误的？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0456.wav",
+      "duration": 2.25,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0457",
+      "text": " 我最近总是失眠，脑子里胡思乱想，控制不住。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0457.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0458",
+      "text": " 我不知道该向谁求助，感觉没有人能理解我的烦恼。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0458.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0459",
+      "text": " 我好像有社交恐惧症，一到人多的地方就感到紧张不安。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0459.wav",
+      "duration": 3.29,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0460",
+      "text": "我很担心家人的身体，但我又不知道能为他们做些什么。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0460.wav",
+      "duration": 2.97,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0461",
+      "text": "我总觉得自己不够好，配不上别人对我的期待。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0461.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0462",
+      "text": "我不知道自己存在的意义是什么，感觉生活没有目标。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0462.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0463",
+      "text": "我是不是让你失望了？我真的很害怕让你失望。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0463.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0464",
+      "text": "我该如何选择？感觉每一条路都充满了不确定性。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0464.wav",
+      "duration": 3.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0465",
+      "text": "我最近的情绪很不稳定，总是会因为一点小事就崩溃。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0465.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0466",
+      "text": "我很害怕被别人讨厌，所以总是在迎合别人，活得好累。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0466.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0467",
+      "text": "我不知道怎样才能变得更优秀，感觉自己离目标很遥远。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0467.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0468",
+      "text": "我对未来充满了焦虑，一想到以后就觉得很害怕。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0468.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0469",
+      "text": "我好像迷路了，找不到人生的方向，谁能帮帮我？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0469.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0470",
+      "text": "我不知道我的努力到底有没有用，会不会都是徒劳？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0470.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0471",
+      "text": "我很担心我的朋友，他最近状态很不好，我该怎么办？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0471.wav",
+      "duration": 3.24,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0472",
+      "text": "我害怕被孤立，所以我总是假装合群，其实很不开心。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0472.wav",
+      "duration": 3.35,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0473",
+      "text": "我该怎么跟我父母开口，告诉他们我真实的想法？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0473.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0474",
+      "text": "我总是在意别人的眼光，活得一点都不像自己。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0474.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0475",
+      "text": "我不知道这种状态还要持续多久，我真的快撑不下去了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0475.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0476",
+      "text": "我很想改变现状，但我又不知道从何下手，好无力。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0476.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0477",
+      "text": "我是不是得了抑郁症？为什么我总是开心不起来？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0477.wav",
+      "duration": 2.5,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0478",
+      "text": "我感觉自己像个孤岛，没有人能够靠近我。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0478.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0479",
+      "text": "我真的好害怕，我怕自己会变成我最讨厌的那种人。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0479.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0480",
+      "text": "我不知道应该相信谁，感觉周围的一切都那么不真实。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0480.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0481",
+      "text": "我的人生，是不是就这样了？我感到很不甘心。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0481.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0482",
+      "text": "我真的不知道该怎么办了，你能给我一点建议吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0482.wav",
+      "duration": 2.54,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0483",
+      "text": "我对一切都提不起兴趣，这是不是不正常？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0483.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0484",
+      "text": "我感觉压力好大，快要喘不过气来了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0484.wav",
+      "duration": 2.14,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0485",
+      "text": "我真的好怕，万一失败了怎么办？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0485.wav",
+      "duration": 1.91,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0486",
+      "text": "我是不是想得太多了？可我就是控制不住。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0486.wav",
+      "duration": 2.43,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0487",
+      "text": "我真的好迷茫，谁能来拉我一把？",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0487.wav",
+      "duration": 2.05,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0488",
+      "text": "我感觉前路一片黑暗，看不到一点光亮。",
+      "scene": "个人烦恼与求助",
+      "emotion": "迷茫担忧",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0488.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0489",
+      "text": " 我今天真的好难过，你能不能抱抱我？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0489.wav",
+      "duration": 2.36,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0490",
+      "text": " 我能跟你聊聊吗？我心里堵得慌，感觉快要爆炸了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0490.wav",
+      "duration": 2.95,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0491",
+      "text": " 我搞砸了很重要的事情，心情差到了极点，你能陪陪我吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0491.wav",
+      "duration": 3.62,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0492",
+      "text": " 我感觉自己好没用，你能不能安慰我一下？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0492.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0493",
+      "text": " 我真的撑不下去了，可不可以在你这里哭一会儿？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0493.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0494",
+      "text": " 我跟家里人吵架了，心情很不好，不想一个人待着。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0494.wav",
+      "duration": 3.19,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0495",
+      "text": " 我只是需要有个人听我说话，什么都不用做，听着就好。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0495.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0496",
+      "text": " 我今天被老师批评了，心里特别委屈，你能安慰我几句吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0496.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0497",
+      "text": " 我真的好累，能不能让我的肩膀靠一下？就一下。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0497.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0498",
+      "text": "我感觉全世界都抛弃我了，你还在我身边，对吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0498.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0499",
+      "text": "我现在脑子很乱，你能帮我理理思绪吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0499.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0500",
+      "text": "我可以相信你吗？我有一个秘密想告诉你。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0500.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0501",
+      "text": "我知道这很傻，但我就是需要一句“没关系，有我在”。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0501.wav",
+      "duration": 3.49,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0502",
+      "text": "我现在只想听听你的声音，那样会让我感到安心。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0502.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0503",
+      "text": "我真的尽力了，但结果还是不尽人意，我好难受。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0503.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0504",
+      "text": "我是不是很差劲？你告诉我，我不是最糟糕的那个，好吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0504.wav",
+      "duration": 3.51,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0505",
+      "text": "我现在谁也不想见，只想跟你待在一起。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0505.wav",
+      "duration": 2.3,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0506",
+      "text": "你能不能告诉我，一切都会好起来的？虽然我知道可能是假的。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0506.wav",
+      "duration": 3.4,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0507",
+      "text": "我觉得自己快要碎掉了，你能帮我把我粘起来吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0507.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0508",
+      "text": "我只是想找个人说说话，把心里的苦水都倒出来。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0508.wav",
+      "duration": 2.86,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0509",
+      "text": "我现在特别需要一个拥抱，一个温暖的拥抱。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0509.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0510",
+      "text": "你能不能别走？就陪我坐一会儿，我害怕一个人。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0510.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0511",
+      "text": "我知道我不该这么脆弱，但这次我真的扛不住了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0511.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0512",
+      "text": "我感觉自己掉进了一个黑洞，你能拉我一把吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0512.wav",
+      "duration": 2.25,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0513",
+      "text": "告诉我这不是我的错，好吗？我需要一点力量。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0513.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0514",
+      "text": "我现在真的很需要一个朋友在我身边。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0514.wav",
+      "duration": 1.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0515",
+      "text": "我能打个电话给你吗？我真的不想一个人面对黑夜。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0515.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0516",
+      "text": "看着我，告诉我，我还有希望，对不对？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0516.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0517",
+      "text": "我感觉自己快要消失了，你能不能证明我還存在着？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0517.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0518",
+      "text": "我真的很难过，你可以给我讲个笑话吗？",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0518.wav",
+      "duration": 2.48,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0519",
+      "text": "我需要一点鼓励，任何鼓励都行。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0519.wav",
+      "duration": 2.2,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0520",
+      "text": "我真的好想大哭一场，但我找不到地方。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0520.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0521",
+      "text": "你可以给我一些力量吗？我觉得自己快没电了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0521.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0522",
+      "text": "陪我走走吧，我不想一个人胡思乱想。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0522.wav",
+      "duration": 2.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0523",
+      "text": "我好冷，不管是身体还是心里。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0523.wav",
+      "duration": 2.02,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0524",
+      "text": "我真的需要你，现在，立刻，马上。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0524.wav",
+      "duration": 2.39,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0525",
+      "text": "你能说点什么吗？什么都好。",
+      "scene": "个人烦恼与求助",
+      "emotion": "寻求安慰",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0525.wav",
+      "duration": 1.87,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0526",
+      "text": " 我知道这很难，但我决定试一试，哪怕失败了也不后悔。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0526.wav",
+      "duration": 3.51,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0527",
+      "text": " 我想清楚了，我要去跟他表白，不管结果如何。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0527.wav",
+      "duration": 2.84,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0528",
+      "text": " 明天我就去找老师谈谈，把我的想法都告诉他。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0528.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0529",
+      "text": " 我决定了，我要报名参加这次演讲比赛，挑战一下自己。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0529.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0530",
+      "text": " 虽然我很害怕，但我不能再逃避了，这是我必须面对的。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0530.wav",
+      "duration": 3.33,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0531",
+      "text": " 从今天起，我要努力改变自己，成为一个更好的人。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0531.wav",
+      "duration": 3.62,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0532",
+      "text": " 我已经准备好了，不管前面有什么困难，我都会勇敢地走下去。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0532.wav",
+      "duration": 3.35,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0533",
+      "text": " 这一次，我不想再听别人的了，我想为自己活一次。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0533.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0534",
+      "text": " 我知道我可能会被拒绝，但我还是想争取一下这个机会。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0534.wav",
+      "duration": 3.01,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0535",
+      "text": "深呼吸，没关系，我可以的，我一定能做到。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0535.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0536",
+      "text": "就算所有人都反对，我也要坚持我的梦想，绝不放弃。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0536.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0537",
+      "text": "我要勇敢地站出来，为不公平的事情发声。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0537.wav",
+      "duration": 2.23,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0538",
+      "text": "这次我不会再沉默了，我要把我的观点大声说出来。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0538.wav",
+      "duration": 2.72,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0539",
+      "text": "我要主动去认识新朋友，走出自己的舒适圈。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0539.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0540",
+      "text": "失败了又怎样？大不了从头再来，我还有的是机会。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0540.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0541",
+      "text": "我决定向他道歉，即使这需要很大的勇气。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0541.wav",
+      "duration": 2.45,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0542",
+      "text": "我要戒掉这个坏习惯，我知道这很难，但我必须做到。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0542.wav",
+      "duration": 3.28,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0543",
+      "text": "我要一个人去旅行，去看看外面的世界，锻炼自己。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0543.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0544",
+      "text": "我准备好了，我要上台了，请为我加油吧！",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0544.wav",
+      "duration": 2.43,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0545",
+      "text": "这一次，我要为自己而战，不再胆小懦弱。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0545.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0546",
+      "text": "我想好了，我要转到我真正喜欢的那个专业去。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0546.wav",
+      "duration": 2.68,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0547",
+      "text": "我要告诉父母我真实的想法，我相信他们会理解我的。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0547.wav",
+      "duration": 2.83,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0548",
+      "text": "我要勇敢地承认我的错误，并承担相应的责任。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0548.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0549",
+      "text": "我要竞选班长，我相信我能为大家做得更多。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0549.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0550",
+      "text": "我要克服我的恐惧，从今天开始练习在公共场合发言。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0550.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0551",
+      "text": "即使前路漫漫，充满荆棘，我也要走下去。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0551.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0552",
+      "text": "我要相信自己，我并不比任何人差，我能行。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0552.wav",
+      "duration": 2.48,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0553",
+      "text": "我要放下过去的包袱，勇敢地迎接新的生活。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0553.wav",
+      "duration": 2.79,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0554",
+      "text": "我要直面我的弱点，并努力去战胜它。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0554.wav",
+      "duration": 2.14,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0555",
+      "text": "好了，不犹豫了，现在就去做，就现在！",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0555.wav",
+      "duration": 2.81,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0556",
+      "text": "我要活出我自己的样子，而不是别人眼中的我。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0556.wav",
+      "duration": 2.57,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0557",
+      "text": "豁出去了，大不了就是从零开始嘛！",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0557.wav",
+      "duration": 2.34,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0558",
+      "text": "我一定要做到，这是我对自己的承诺。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0558.wav",
+      "duration": 2.3,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0559",
+      "text": "我要勇敢地对那些我不喜欢的事情说“不”。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0559.wav",
+      "duration": 2.14,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0560",
+      "text": "我要迈出这第一步，虽然腿有点抖。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0560.wav",
+      "duration": 2.29,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0561",
+      "text": "我相信，只要我勇敢地去尝试，就一定有收获。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0561.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0562",
+      "text": "我要为我的未来负责，不能再这样混下去了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0562.wav",
+      "duration": 2.52,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0563",
+      "text": "我来了，我看见了，我要征服它！",
+      "scene": "个人烦恼与求助",
+      "emotion": "鼓起勇气",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0563.wav",
+      "duration": 2.21,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0564",
+      "text": " 呵，我可真是个天才，这么简单的题都能做错。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0564.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0565",
+      "text": " 你看我，除了吃饭第一名，干啥啥不行。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0565.wav",
+      "duration": 2.48,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0566",
+      "text": " 像我这样的人，能平平安安活到今天，也算是个奇迹了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0566.wav",
+      "duration": 3.33,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0567",
+      "text": " 别安慰我了，我就是那种扶不上墙的烂泥，我自己知道。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0567.wav",
+      "duration": 3.51,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0568",
+      "text": " 我这脑子，估计就是个摆设，主要功能是显得个子高。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0568.wav",
+      "duration": 3.26,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0569",
+      "text": " 我要是把睡懒觉的劲头用在学习上，估计早就上清华了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0569.wav",
+      "duration": 2.93,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0570",
+      "text": " 放心，我运气一向很好，完美避开所有正确答案。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0570.wav",
+      "duration": 3.1,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0571",
+      "text": " 我这社交能力，大概跟鱼的记忆力有的一拼吧。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0571.wav",
+      "duration": 2.56,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0572",
+      "text": " 害，别提了，我这脸皮，比城墙拐角还厚，不怕丢人。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0572.wav",
+      "duration": 3.98,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0573",
+      "text": "我这哪是选择困难症，我这是因为穷，说得那么好听干嘛。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0573.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0574",
+      "text": "就我这智商，能想到这一步已经很不容易了，别为难我了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0574.wav",
+      "duration": 3.31,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0575",
+      "text": "恭喜我，今天又成功地浪费了一整天，效率真高啊。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0575.wav",
+      "duration": 3.08,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0576",
+      "text": "我这双手，除了打游戏和点外卖，基本没什么别的用处了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0576.wav",
+      "duration": 2.77,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0577",
+      "text": "我的人生就是一个笑话，讲给你听，你可别哭啊。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0577.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0578",
+      "text": "像我这种小透明，消失了估计都没人会发现吧？",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0578.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0579",
+      "text": "我可真是个小机灵鬼，总能精准地把事情搞砸。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0579.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0580",
+      "text": "别夸我了，再夸我，我就要找不到北了，哦不对，我本来就路痴。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0580.wav",
+      "duration": 3.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0581",
+      "text": "我这记忆力，说忘就忘，比金鱼还快，干净利落。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0581.wav",
+      "duration": 3.11,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0582",
+      "text": "嗨，我这拖延症，估计是晚期了，没救了，等死吧。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0582.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0583",
+      "text": "我可能就是个凑数的吧，为了看起来人多一点。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0583.wav",
+      "duration": 2.65,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0584",
+      "text": "我这身材，夏天跟雪糕似的，一出门就化了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0584.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0585",
+      "text": "没事，我心理素质好得很，毕竟天天被自己菜哭。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0585.wav",
+      "duration": 3.38,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0586",
+      "text": "像我这种人，能有什么烦恼呢？不过是想得开罢了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0586.wav",
+      "duration": 2.88,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0587",
+      "text": "嗨，我这破锣嗓子，就不去污染大家的耳朵了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0587.wav",
+      "duration": 2.59,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0588",
+      "text": "我这颜值，走在路上，绝对的安全，没人会多看一眼。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0588.wav",
+      "duration": 3.76,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0589",
+      "text": "我这计划能力，堪称完美，完美地避开了所有可行性。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0589.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0590",
+      "text": "我有什么优点？我想想，嗯……算了，还是别为难自己了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0590.wav",
+      "duration": 3.92,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0591",
+      "text": "我这人最大的优点就是有自知之明，知道自己啥也不是。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0591.wav",
+      "duration": 2.75,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0592",
+      "text": "我这钱包，比我的脸还干净，真是让人羡慕啊。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0592.wav",
+      "duration": 2.9,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0593",
+      "text": "我就是那种间歇性踌躇满志，持续性混吃等死的人。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0593.wav",
+      "duration": 2.99,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0594",
+      "text": "别问我为什么单身，优秀的人总是孤独的嘛。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0594.wav",
+      "duration": 2.63,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0595",
+      "text": "我可真是谢谢你了，又给我提供了一个嘲笑自己的素材。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0595.wav",
+      "duration": 3.17,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0596",
+      "text": "我不配，真的，这么好的东西，我怎么配得上呢。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0596.wav",
+      "duration": 3.06,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0597",
+      "text": "哈哈，我真是太会安慰人了，把自己都说笑了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0597.wav",
+      "duration": 2.74,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0598",
+      "text": "行了，我就是个废物，这个设定我接受了。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0598.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0599",
+      "text": "我这运气，买瓶水都能再来一箱，可惜是“谢谢品尝”。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0599.wav",
+      "duration": 3.33,
+      "speaker": "nezha"
+    },
+    {
+      "id": "nezha_emotion_0600",
+      "text": "我还是有点用的，至少能当个反面教材。",
+      "scene": "个人烦恼与求助",
+      "emotion": "带有讽刺/自嘲",
+      "audio_path": "/root/autodl-tmp/data/audio/nezha_emotion/nezha_emotion_0600.wav",
+      "duration": 2.66,
+      "speaker": "nezha"
+    }
+  ],
+  "total_count": 600,
+  "completed_count": 600,
+  "speaker_info": {
+    "name": "nezha",
+    "model": "nezha"
+  },
+  "metadata": {
+    "scenes": [
+      "学习与成长",
+      "社交与娱乐",
+      "日常生活与家庭",
+      "个人烦恼与求助"
+    ],
+    "emotions": [
+      "兴奋喜悦",
+      "专注认真",
+      "困惑不解",
+      "沮丧焦虑",
+      "高兴期待",
+      "八卦好奇",
+      "失落委屈",
+      "无聊慵懒",
+      "感激温暖",
+      "不耐烦敷衍",
+      "争辩委屈",
+      "轻松惬意",
+      "迷茫担忧",
+      "寻求安慰",
+      "鼓起勇气",
+      "带有讽刺/自嘲"
+    ],
+    "scene_distribution": {
+      "学习与成长": 150,
+      "社交与娱乐": 150,
+      "日常生活与家庭": 150,
+      "个人烦恼与求助": 150
+    },
+    "emotion_distribution": {
+      "兴奋喜悦": 38,
+      "专注认真": 37,
+      "困惑不解": 38,
+      "沮丧焦虑": 37,
+      "高兴期待": 38,
+      "八卦好奇": 37,
+      "失落委屈": 38,
+      "无聊慵懒": 37,
+      "感激温暖": 38,
+      "不耐烦敷衍": 37,
+      "争辩委屈": 38,
+      "轻松惬意": 37,
+      "迷茫担忧": 38,
+      "寻求安慰": 37,
+      "鼓起勇气": 38,
+      "带有讽刺/自嘲": 37
+    }
+  },
+  "created_at": "2025-08-07T14:40:12.403731",
+  "audio_dir": "/root/autodl-tmp/data/audio/nezha_emotion"
+}

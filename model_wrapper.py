@@ -69,7 +69,23 @@ class HiggsAudioModelWrapper(nn.Module):
                             shift_labels.view(-1),
                             ignore_index=-100
                         )
-        
+        audio_ce = None
+        if hasattr(outputs, "audio_logits") and outputs.audio_logits is not None \
+        and "label_audio_ids" in kwargs and kwargs["label_audio_ids"] is not None \
+        and kwargs["label_audio_ids"].numel() > 0:
+            audio_logits = outputs.audio_logits  # [T, n_q, K]
+            T, n_q, K = audio_logits.shape
+            # [T*n_q, K]
+            audio_logits = audio_logits.reshape(-1, K)
+            # [n_q, T] -> [T, n_q] -> [T*n_q]
+            audio_labels = kwargs["label_audio_ids"].transpose(0, 1).reshape(-1).to(audio_logits.device)
+
+            audio_ce = F.cross_entropy(audio_logits, audio_labels, ignore_index=-100)
+
+            # 和文本 CE 相加（可加权）
+            audio_ce_weight = getattr(self.config, "audio_ce_weight", 1.0)
+            loss = (loss if loss is not None else 0.0) + audio_ce_weight * audio_ce
+            
         # If still no loss and we have labels, create a dummy loss to avoid None
         if loss is None and 'label_ids' in kwargs and kwargs['label_ids'] is not None:
             # Return a small dummy loss to keep training going
